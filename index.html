@@ -84,7 +84,7 @@ header p {
 button {
     border: none;
     border-radius: 10px;
-    padding: 12px 18px;
+    padding: 12px 20px;
     font-size: 16px;
     cursor: pointer;
     background: #8b2f00;
@@ -97,19 +97,6 @@ button:hover {
 
 button.active {
     background: #d66b00;
-}
-
-.listen {
-    margin-top: 25px;
-    text-align: center;
-}
-
-.listen button {
-    background: #19733b;
-}
-
-.stop {
-    background: #555 !important;
 }
 
 .content {
@@ -130,15 +117,18 @@ button.active {
     border-radius: 8px;
 }
 
-.navigation {
-    display: flex;
-    justify-content: space-between;
-    margin-top: 30px;
-    gap: 10px;
+.listen {
+    margin-top: 25px;
+    text-align: center;
 }
 
-.navigation button {
-    flex: 1;
+.listen button:first-child {
+    background: #19733b;
+}
+
+.stop {
+    background: #555 !important;
+    margin-left: 8px;
 }
 
 footer {
@@ -148,6 +138,7 @@ footer {
 }
 
 @media(max-width:600px) {
+
     header h1 {
         font-size: 25px;
     }
@@ -159,6 +150,10 @@ footer {
     .image-box {
         height: 180px;
     }
+
+    .card {
+        padding: 18px;
+    }
 }
 </style>
 </head>
@@ -167,72 +162,82 @@ footer {
 
 <header>
     <h1>🛕 Shri Ram Journey</h1>
-    <p>Explore the places associated with the journey of Shri Ram</p>
+    <p>Explore places associated with the journey of Shri Ram</p>
 </header>
+
 
 <div class="container">
 
 <div class="card">
 
-<div class="place">
-    <h2 id="placeName">Ayodhya</h2>
-    <small id="placeSubtitle">Uttar Pradesh, India</small>
-</div>
+    <div class="place">
+        <h2 id="placeName">Ayodhya</h2>
+        <small id="placeSubtitle">Uttar Pradesh, India</small>
+    </div>
 
-<div class="image-box" id="emoji">🛕</div>
 
-<div class="buttons">
-    <button id="hindiBtn" class="active" onclick="setLanguage('hi')">
-        🇮🇳 हिंदी
-    </button>
+    <div class="image-box" id="emoji">
+        🛕
+    </div>
 
-    <button id="englishBtn" onclick="setLanguage('en')">
-        🇬🇧 English
-    </button>
-</div>
 
-<div class="content">
+    <div class="buttons">
 
-    <h3 id="heading"></h3>
+        <button id="hindiBtn"
+                class="active"
+                onclick="setLanguage('hi')">
+            🇮🇳 हिंदी
+        </button>
 
-    <p id="description"></p>
+        <button id="englishBtn"
+                onclick="setLanguage('en')">
+            🇬🇧 English
+        </button>
 
-    <div class="info">
-        <strong id="locationLabel"></strong>
-        <span id="location"></span>
-        <br><br>
-        <strong id="associationLabel"></strong>
-        <span id="association"></span>
+    </div>
+
+
+    <div class="content">
+
+        <h3 id="heading"></h3>
+
+        <p id="description"></p>
+
+
+        <div class="info">
+
+            <strong id="locationLabel"></strong>
+            <span id="location"></span>
+
+            <br><br>
+
+            <strong id="associationLabel"></strong>
+            <span id="association"></span>
+
+        </div>
+
+    </div>
+
+
+    <div class="listen">
+
+        <button onclick="speak()">
+            🔊 <span id="listenText">सुनें</span>
+        </button>
+
+        <button class="stop"
+                onclick="stopVoice()">
+
+            ⏹ <span id="stopText">रोकें</span>
+
+        </button>
+
     </div>
 
 </div>
 
-<div class="listen">
-
-    <button onclick="speak()">
-        🔊 <span id="listenText">सुनें</span>
-    </button>
-
-    <button class="stop" onclick="stopVoice()">
-        ⏹ <span id="stopText">रोकें</span>
-    </button>
-
 </div>
 
-<div class="navigation">
-
-    <button onclick="previousPlace()">
-        ⬅️ <span id="previousText">पिछला</span>
-    </button>
-
-    <button onclick="nextPlace()">
-        <span id="nextText">अगला</span> ➡️
-    </button>
-
-</div>
-
-</div>
-</div>
 
 <footer>
     © 2026 Shri Ram Journey | Educational Project
@@ -244,227 +249,323 @@ footer {
 const places = {
 
     ayodhya: {
+
         name: "Ayodhya",
         subtitle: "Uttar Pradesh, India",
         emoji: "🛕",
 
         hi: {
+
             heading: "अयोध्या के बारे में",
+
             description:
             "अयोध्या उत्तर प्रदेश में सरयू नदी के तट पर स्थित एक प्राचीन और महत्वपूर्ण नगर है। रामायण की परंपरा में इसे भगवान श्री राम की जन्मभूमि और प्राचीन कोशल राज्य की राजधानी माना जाता है। श्री राम का बचपन और युवावस्था अयोध्या से जुड़ा हुआ है। रामायण की कथा में अयोध्या से ही उनके वनवास की महत्वपूर्ण यात्रा प्रारंभ होती है। आज भी अयोध्या भारतीय संस्कृति और श्री राम से जुड़ी धार्मिक परंपराओं में अत्यंत महत्वपूर्ण स्थान रखती है।",
+
             location: "उत्तर प्रदेश, भारत",
-            association: "श्री राम की जन्मभूमि और उनके जीवन तथा वनवास की कथा का प्रारंभिक स्थान"
+
+            association:
+            "श्री राम की जन्मभूमि और उनके जीवन तथा वनवास की कथा का प्रारंभिक स्थान"
         },
 
         en: {
+
             heading: "About Ayodhya",
+
             description:
             "Ayodhya is an ancient and important city situated on the banks of the River Sarayu in Uttar Pradesh. In the Ramayana tradition, it is regarded as the birthplace of Shri Ram and the capital of the ancient kingdom of Kosala. Shri Ram's childhood and youth are associated with Ayodhya. According to the Ramayana tradition, an important part of his journey into exile began from Ayodhya. The city continues to hold an important place in Indian culture and traditions associated with Shri Ram.",
+
             location: "Uttar Pradesh, India",
-            association: "Traditionally regarded as the birthplace of Shri Ram and the starting point of his exile journey"
+
+            association:
+            "Traditionally regarded as the birthplace of Shri Ram and the starting point of his exile"
         }
     },
 
+
     shringverpur: {
+
         name: "Shringverpur",
         subtitle: "Uttar Pradesh, India",
         emoji: "🌊",
 
         hi: {
+
             heading: "श्रृंगवेरपुर",
+
             description:
             "श्रृंगवेरपुर को रामायण की परंपरा में श्री राम के वनवास के प्रारंभिक मार्ग से जोड़ा जाता है। यह स्थान वर्तमान उत्तर प्रदेश में प्रयागराज क्षेत्र के निकट माना जाता है। परंपरा के अनुसार यहाँ श्री राम की भेंट निषादराज गुह से हुई और गंगा नदी पार करने की कथा इससे जुड़ी है।",
+
             location: "उत्तर प्रदेश, भारत",
-            association: "निषादराज गुह और गंगा पार करने की परंपरागत कथा से जुड़ा स्थान"
+
+            association:
+            "निषादराज गुह और गंगा पार करने की परंपरागत कथा से जुड़ा स्थान"
         },
 
         en: {
+
             heading: "Shringverpur",
+
             description:
             "Shringverpur is traditionally associated with the early part of Shri Ram's journey during exile. It is identified with a region near present-day Prayagraj in Uttar Pradesh. According to the Ramayana tradition, Shri Ram met Nishadraj Guha here, and the crossing of the River Ganga is associated with this place.",
+
             location: "Uttar Pradesh, India",
-            association: "Traditionally associated with Nishadraj Guha and the crossing of the River Ganga"
+
+            association:
+            "Traditionally associated with Nishadraj Guha and the crossing of the River Ganga"
         }
     },
 
+
     prayagraj: {
+
         name: "Prayagraj",
         subtitle: "Uttar Pradesh, India",
         emoji: "🌊",
 
         hi: {
+
             heading: "प्रयागराज",
+
             description:
             "प्रयागराज गंगा, यमुना और परंपरा में सरस्वती से जुड़े त्रिवेणी संगम के लिए प्रसिद्ध है। रामायण की परंपरा में श्री राम, माता सीता और लक्ष्मण के महर्षि भारद्वाज के आश्रम में आने का वर्णन मिलता है। यह स्थान भारतीय संस्कृति और तीर्थ परंपरा में भी अत्यंत महत्वपूर्ण है।",
+
             location: "उत्तर प्रदेश, भारत",
-            association: "महर्षि भारद्वाज के आश्रम से जुड़ी रामायण परंपरा"
+
+            association:
+            "महर्षि भारद्वाज के आश्रम से जुड़ी रामायण परंपरा"
         },
 
         en: {
+
             heading: "Prayagraj",
+
             description:
             "Prayagraj is famous for the Triveni Sangam, traditionally associated with the meeting of the Ganga, Yamuna and Saraswati. In the Ramayana tradition, Shri Ram, Sita and Lakshman are associated with the ashram of Sage Bharadwaja in this region. Prayagraj also holds an important place in Indian pilgrimage and culture.",
+
             location: "Uttar Pradesh, India",
-            association: "Traditionally associated with the ashram of Sage Bharadwaja"
+
+            association:
+            "Traditionally associated with the ashram of Sage Bharadwaja"
         }
     },
 
+
     chitrakoot: {
+
         name: "Chitrakoot",
         subtitle: "Uttar Pradesh / Madhya Pradesh",
         emoji: "🏞️",
 
         hi: {
+
             heading: "चित्रकूट",
+
             description:
             "चित्रकूट श्री राम के वनवास की कथा में एक महत्वपूर्ण स्थान है। रामायण की परंपरा के अनुसार श्री राम, माता सीता और लक्ष्मण ने यहाँ वनवास का एक महत्वपूर्ण समय बिताया। भरत के श्री राम से मिलने आने की कथा भी चित्रकूट से जुड़ी हुई है।",
+
             location: "उत्तर प्रदेश और मध्य प्रदेश की सीमा के पास",
-            association: "वनवास के प्रारंभिक समय और भरत से भेंट की परंपरा"
+
+            association:
+            "वनवास के प्रारंभिक समय और भरत से भेंट की परंपरा"
         },
 
         en: {
+
             heading: "Chitrakoot",
+
             description:
             "Chitrakoot is an important place in the traditional account of Shri Ram's exile. According to the Ramayana tradition, Shri Ram, Sita and Lakshman spent an important period of their exile here. The meeting between Bharat and Shri Ram is also traditionally associated with Chitrakoot.",
+
             location: "Near the Uttar Pradesh–Madhya Pradesh border",
-            association: "Associated with the early period of exile and the meeting with Bharat"
+
+            association:
+            "Associated with the early period of exile and the meeting with Bharat"
         }
     },
 
+
     dandakaranya: {
+
         name: "Dandakaranya",
         subtitle: "Central India",
         emoji: "🌳",
 
         hi: {
+
             heading: "दंडकारण्य",
+
             description:
             "दंडकारण्य रामायण की परंपरा में वर्णित एक विशाल वन क्षेत्र था। आधुनिक मानचित्र पर इसे मध्य भारत के कई क्षेत्रों से जोड़ा जाता है। श्री राम, सीता और लक्ष्मण के वनवास के दौरान इस वन क्षेत्र से गुजरने और यहाँ रहने की अनेक कथाएँ मिलती हैं।",
+
             location: "मध्य भारत का विस्तृत क्षेत्र",
-            association: "वनवास के दौरान यात्रा और निवास से जुड़ा विशाल वन क्षेत्र"
+
+            association:
+            "वनवास के दौरान यात्रा और निवास से जुड़ा विशाल वन क्षेत्र"
         },
 
         en: {
+
             heading: "Dandakaranya",
+
             description:
             "Dandakaranya is described in the Ramayana tradition as a vast forest region. In modern geographical discussions, it is associated with several areas of central India. Many traditional accounts connect Shri Ram, Sita and Lakshman with travelling through and staying in this forest region during their exile.",
+
             location: "A broad region of central India",
-            association: "Associated with travel and residence during the period of exile"
+
+            association:
+            "Associated with travel and residence during the period of exile"
         }
     },
 
+
     panchavati: {
+
         name: "Panchavati / Nashik",
         subtitle: "Maharashtra, India",
         emoji: "🌳",
 
         hi: {
+
             heading: "पंचवटी",
+
             description:
             "पंचवटी महाराष्ट्र के नासिक क्षेत्र में गोदावरी नदी के पास स्थित एक स्थान है जिसे रामायण की परंपरा में श्री राम, माता सीता और लक्ष्मण के वनवास से जोड़ा जाता है। यहाँ उनके निवास की कथा मिलती है। सीता हरण से संबंधित महत्वपूर्ण घटनाएँ भी पंचवटी की परंपरा से जुड़ी हैं।",
+
             location: "नासिक, महाराष्ट्र, भारत",
-            association: "वनवास और सीता हरण से जुड़ी महत्वपूर्ण रामायण परंपराएँ"
+
+            association:
+            "वनवास और सीता हरण से जुड़ी महत्वपूर्ण रामायण परंपराएँ"
         },
 
         en: {
+
             heading: "Panchavati / Nashik",
+
             description:
             "Panchavati is a place in the Nashik region of Maharashtra, near the River Godavari. It is traditionally associated with the period when Shri Ram, Sita and Lakshman lived during their exile. Important events connected with the abduction of Sita are also traditionally associated with Panchavati.",
+
             location: "Nashik, Maharashtra, India",
-            association: "Associated with the period of exile and important events surrounding Sita's abduction"
+
+            association:
+            "Associated with the period of exile and important events surrounding Sita's abduction"
         }
     },
 
+
     kishkindha: {
+
         name: "Kishkindha / Hampi",
         subtitle: "Karnataka, India",
         emoji: "🐒",
 
         hi: {
+
             heading: "किष्किंधा",
+
             description:
             "किष्किंधा को रामायण की परंपरा में वानर राज्य के रूप में वर्णित किया गया है। आधुनिक समय में हम्पी और उसके आसपास के क्षेत्र को परंपरागत रूप से किष्किंधा से जोड़ा जाता है। इसी कथा-परंपरा में श्री राम की भेंट सुग्रीव और हनुमान से होती है और आगे सीता की खोज के लिए वानर सेना की सहायता मिलती है।",
+
             location: "कर्नाटक, भारत",
-            association: "परंपरागत रूप से सुग्रीव, हनुमान और वानर राज्य से जुड़ा स्थान"
+
+            association:
+            "परंपरागत रूप से सुग्रीव, हनुमान और वानर राज्य से जुड़ा स्थान"
         },
 
         en: {
+
             heading: "Kishkindha / Hampi",
+
             description:
             "Kishkindha is described in the Ramayana tradition as the kingdom of the Vanaras. The Hampi region of present-day Karnataka is traditionally identified with Kishkindha. In this part of the story, Shri Ram meets Sugriva and Hanuman, and receives the help of the Vanara army in the search for Sita.",
+
             location: "Karnataka, India",
-            association: "Traditionally associated with Sugriva, Hanuman and the Vanara kingdom"
+
+            association:
+            "Traditionally associated with Sugriva, Hanuman and the Vanara kingdom"
         }
     },
 
+
     rameswaram: {
+
         name: "Rameswaram & Dhanushkodi",
         subtitle: "Tamil Nadu, India",
         emoji: "🌊",
 
         hi: {
+
             heading: "रामेश्वरम और धनुष्कोडी",
+
             description:
             "रामेश्वरम और धनुष्कोडी तमिलनाडु के समुद्री क्षेत्र में स्थित महत्वपूर्ण स्थान हैं। रामायण की परंपरा में यह क्षेत्र श्री राम की लंका की ओर यात्रा और समुद्र से जुड़े प्रसंगों के साथ जोड़ा जाता है। रामेश्वरम आज भी एक प्रसिद्ध तीर्थ स्थल है।",
+
             location: "तमिलनाडु, भारत",
-            association: "लंका की ओर यात्रा और समुद्र से जुड़े रामायण प्रसंगों की परंपरा"
+
+            association:
+            "लंका की ओर यात्रा और समुद्र से जुड़े रामायण प्रसंगों की परंपरा"
         },
 
         en: {
+
             heading: "Rameswaram & Dhanushkodi",
+
             description:
             "Rameswaram and Dhanushkodi are important places in the coastal region of Tamil Nadu. In the Ramayana tradition, this region is associated with Shri Ram's journey towards Lanka and events connected with the sea. Rameswaram is also an important pilgrimage destination.",
+
             location: "Tamil Nadu, India",
-            association: "Traditionally associated with the journey towards Lanka and events connected with the sea"
+
+            association:
+            "Traditionally associated with the journey towards Lanka and events connected with the sea"
         }
     },
 
+
     janakpur: {
+
         name: "Janakpur",
-        subtitle: "Madhesh Province, Nepal",
+        subtitle: "Nepal",
         emoji: "🏛️",
 
         hi: {
+
             heading: "जनकपुर",
+
             description:
             "जनकपुर नेपाल में स्थित एक प्रसिद्ध धार्मिक और सांस्कृतिक नगर है। रामायण की परंपरा में इसे मिथिला की राजधानी और माता सीता की जन्मभूमि के रूप में माना जाता है। श्री राम और माता सीता के विवाह की कथा भी जनकपुर और मिथिला से गहराई से जुड़ी हुई है।",
+
             location: "नेपाल",
-            association: "मिथिला और माता सीता से जुड़ा प्रमुख परंपरागत स्थान"
+
+            association:
+            "मिथिला और माता सीता से जुड़ा प्रमुख परंपरागत स्थान"
         },
 
         en: {
+
             heading: "Janakpur",
+
             description:
             "Janakpur is a famous religious and cultural city in Nepal. In the Ramayana tradition, it is associated with the ancient region of Mithila and is traditionally regarded as the birthplace of Sita. The story of the marriage of Shri Ram and Sita is also deeply associated with Janakpur and Mithila.",
+
             location: "Nepal",
-            association: "A major traditional site associated with Mithila and Sita"
+
+            association:
+            "A major traditional site associated with Mithila and Sita"
         }
     }
+
 };
 
 
-const order = [
-    "ayodhya",
-    "shringverpur",
-    "prayagraj",
-    "chitrakoot",
-    "dandakaranya",
-    "panchavati",
-    "kishkindha",
-    "rameswaram",
-    "janakpur"
-];
-
-
-let currentPlace = getPlaceFromURL();
 let currentLanguage = "hi";
 
 
-function getPlaceFromURL() {
+function getPlace() {
 
-    const params = new URLSearchParams(window.location.search);
+    const params =
+        new URLSearchParams(window.location.search);
 
-    const place = params.get("place");
+    const place =
+        params.get("place");
 
     if (place && places[place]) {
         return place;
@@ -474,20 +575,24 @@ function getPlaceFromURL() {
 }
 
 
-function displayPlace() {
+const currentPlace = getPlace();
 
-    const data = places[currentPlace];
 
-    document.getElementById("placeName").innerText = data.name;
-    document.getElementById("placeSubtitle").innerText = data.subtitle;
-    document.getElementById("emoji").innerText = data.emoji;
+function updatePage() {
+
+    const place =
+        places[currentPlace];
+
+    document.getElementById("placeName").innerText =
+        place.name;
+
+    document.getElementById("placeSubtitle").innerText =
+        place.subtitle;
+
+    document.getElementById("emoji").innerText =
+        place.emoji;
 
     updateLanguage();
-
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-    });
 }
 
 
@@ -498,10 +603,16 @@ function setLanguage(language) {
     currentLanguage = language;
 
     document.getElementById("hindiBtn")
-        .classList.toggle("active", language === "hi");
+        .classList.toggle(
+            "active",
+            language === "hi"
+        );
 
     document.getElementById("englishBtn")
-        .classList.toggle("active", language === "en");
+        .classList.toggle(
+            "active",
+            language === "en"
+        );
 
     updateLanguage();
 }
@@ -509,7 +620,9 @@ function setLanguage(language) {
 
 function updateLanguage() {
 
-    const data = places[currentPlace][currentLanguage];
+    const data =
+        places[currentPlace][currentLanguage];
+
 
     document.getElementById("heading").innerText =
         data.heading;
@@ -538,12 +651,6 @@ function updateLanguage() {
         document.getElementById("stopText").innerText =
             "रोकें";
 
-        document.getElementById("previousText").innerText =
-            "पिछला";
-
-        document.getElementById("nextText").innerText =
-            "अगला";
-
     } else {
 
         document.getElementById("locationLabel").innerText =
@@ -557,12 +664,6 @@ function updateLanguage() {
 
         document.getElementById("stopText").innerText =
             "Stop";
-
-        document.getElementById("previousText").innerText =
-            "Previous";
-
-        document.getElementById("nextText").innerText =
-            "Next";
     }
 }
 
@@ -571,120 +672,90 @@ function speak() {
 
     stopVoice();
 
-    const data = places[currentPlace][currentLanguage];
+    const data =
+        places[currentPlace][currentLanguage];
 
     const text =
-        data.heading + ". " +
-        data.description + ". " +
-        data.association + ".";
+        data.heading +
+        ". " +
+        data.description +
+        ". " +
+        data.association +
+        ".";
+
 
     const speech =
         new SpeechSynthesisUtterance(text);
 
-    speech.lang =
-        currentLanguage === "hi"
-        ? "hi-IN"
-        : "en-IN";
+
+    if (currentLanguage === "hi") {
+
+        speech.lang = "hi-IN";
+
+    } else {
+
+        speech.lang = "en-IN";
+
+    }
+
 
     speech.rate = 0.85;
     speech.pitch = 1;
     speech.volume = 1;
 
-    const voices = speechSynthesis.getVoices();
 
-    const languageCode =
-        currentLanguage === "hi"
-        ? "hi-IN"
-        : "en-IN";
+    const voices =
+        speechSynthesis.getVoices();
 
-    let voice = voices.find(v =>
-        v.lang.toLowerCase() ===
-        languageCode.toLowerCase()
-    );
+
+    let voice =
+        voices.find(v =>
+            v.lang.toLowerCase() ===
+            speech.lang.toLowerCase()
+        );
+
 
     if (!voice) {
-        voice = voices.find(v =>
-            v.lang.toLowerCase().startsWith(
-                currentLanguage
-            )
-        );
+
+        voice =
+            voices.find(v =>
+                v.lang
+                .toLowerCase()
+                .startsWith(
+                    currentLanguage
+                )
+            );
+
     }
 
+
     if (voice) {
+
         speech.voice = voice;
+
     }
+
 
     speechSynthesis.speak(speech);
 }
 
 
 function stopVoice() {
+
     speechSynthesis.cancel();
+
 }
 
 
-function nextPlace() {
+speechSynthesis.onvoiceschanged =
+function() {
 
-    stopVoice();
-
-    let index = order.indexOf(currentPlace);
-
-    index++;
-
-    if (index >= order.length) {
-        index = 0;
-    }
-
-    currentPlace = order[index];
-
-    history.pushState(
-        {},
-        "",
-        "?place=" + currentPlace
-    );
-
-    displayPlace();
-}
-
-
-function previousPlace() {
-
-    stopVoice();
-
-    let index = order.indexOf(currentPlace);
-
-    index--;
-
-    if (index < 0) {
-        index = order.length - 1;
-    }
-
-    currentPlace = order[index];
-
-    history.pushState(
-        {},
-        "",
-        "?place=" + currentPlace
-    );
-
-    displayPlace();
-}
-
-
-window.onpopstate = function() {
-
-    currentPlace = getPlaceFromURL();
-
-    displayPlace();
-};
-
-
-speechSynthesis.onvoiceschanged = function() {
     speechSynthesis.getVoices();
+
 };
 
 
-displayPlace();
+updatePage();
 
 </script>
 

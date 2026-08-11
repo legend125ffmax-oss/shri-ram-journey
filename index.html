@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -33,6 +32,7 @@ header h1 {
 
 header p {
     margin-top: 8px;
+    font-size: 16px;
 }
 
 .container {
@@ -60,6 +60,7 @@ header p {
 
 .place small {
     color: #76502d;
+    font-size: 15px;
 }
 
 .image-box {
@@ -70,7 +71,7 @@ header p {
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 60px;
+    font-size: 70px;
 }
 
 .buttons {
@@ -135,6 +136,7 @@ footer {
     text-align: center;
     padding: 25px;
     color: #69441f;
+    font-size: 14px;
 }
 
 @media(max-width:600px) {
@@ -149,6 +151,7 @@ footer {
 
     .image-box {
         height: 180px;
+        font-size: 55px;
     }
 
     .card {
@@ -162,7 +165,7 @@ footer {
 
 <header>
     <h1>🛕 Shri Ram Journey</h1>
-    <p>Explore places associated with the journey of Shri Ram</p>
+    <p>Explore places associated with the journey and life of Shri Ram</p>
 </header>
 
 
@@ -175,11 +178,9 @@ footer {
         <small id="placeSubtitle">Uttar Pradesh, India</small>
     </div>
 
-
     <div class="image-box" id="emoji">
         🛕
     </div>
-
 
     <div class="buttons">
 
@@ -196,13 +197,11 @@ footer {
 
     </div>
 
-
     <div class="content">
 
         <h3 id="heading"></h3>
 
         <p id="description"></p>
-
 
         <div class="info">
 
@@ -218,7 +217,6 @@ footer {
 
     </div>
 
-
     <div class="listen">
 
         <button onclick="speak()">
@@ -227,9 +225,7 @@ footer {
 
         <button class="stop"
                 onclick="stopVoice()">
-
             ⏹ <span id="stopText">रोकें</span>
-
         </button>
 
     </div>
@@ -247,6 +243,10 @@ footer {
 <script>
 
 const places = {
+
+    /* =========================
+       1. AYODHYA
+    ========================= */
 
     ayodhya: {
 
@@ -282,6 +282,10 @@ const places = {
     },
 
 
+    /* =========================
+       2. SHRINGVERPUR
+    ========================= */
+
     shringverpur: {
 
         name: "Shringverpur",
@@ -315,6 +319,10 @@ const places = {
         }
     },
 
+
+    /* =========================
+       3. PRAYAGRAJ
+    ========================= */
 
     prayagraj: {
 
@@ -350,6 +358,10 @@ const places = {
     },
 
 
+    /* =========================
+       4. CHITRAKOOT
+    ========================= */
+
     chitrakoot: {
 
         name: "Chitrakoot",
@@ -383,6 +395,10 @@ const places = {
         }
     },
 
+
+    /* =========================
+       5. DANDAKARANYA
+    ========================= */
 
     dandakaranya: {
 
@@ -418,6 +434,10 @@ const places = {
     },
 
 
+    /* =========================
+       6. PANCHAVATI
+    ========================= */
+
     panchavati: {
 
         name: "Panchavati / Nashik",
@@ -451,6 +471,10 @@ const places = {
         }
     },
 
+
+    /* =========================
+       7. KISHKINDHA
+    ========================= */
 
     kishkindha: {
 
@@ -486,6 +510,10 @@ const places = {
     },
 
 
+    /* =========================
+       8. RAMESWARAM
+    ========================= */
+
     rameswaram: {
 
         name: "Rameswaram & Dhanushkodi",
@@ -520,6 +548,48 @@ const places = {
     },
 
 
+    /* =========================
+       9. LANKA
+    ========================= */
+
+    lanka: {
+
+        name: "Lanka",
+        subtitle: "Traditionally identified with Sri Lanka",
+        emoji: "🏝️",
+
+        hi: {
+
+            heading: "लंका",
+
+            description:
+            "रामायण की परंपरा में लंका को रावण के राज्य के रूप में वर्णित किया गया है। सीता माता के हरण के बाद उन्हें लंका ले जाया गया और श्री राम ने सीता की खोज करते हुए समुद्र पार करके लंका की ओर प्रस्थान किया। रामायण की कथा का अंतिम और महत्वपूर्ण युद्ध भी लंका से जुड़ा हुआ है, जहाँ श्री राम और रावण के बीच युद्ध हुआ। वर्तमान समय में लंका की पहचान परंपरागत रूप से श्रीलंका से की जाती है।",
+
+            location: "श्रीलंका से परंपरागत रूप से संबद्ध",
+
+            association:
+            "रावण का राज्य, सीता की खोज और राम-रावण युद्ध से जुड़ा प्रमुख रामायण स्थान"
+        },
+
+        en: {
+
+            heading: "Lanka",
+
+            description:
+            "In the Ramayana tradition, Lanka is described as the kingdom of Ravana. After Sita was abducted, she was taken to Lanka, and Shri Ram travelled towards Lanka after crossing the sea in the traditional account. The major final battle between Shri Ram and Ravana is also associated with Lanka. In modern tradition, Lanka is commonly identified with Sri Lanka, although the exact historical and geographical identification is a matter of tradition and scholarly discussion.",
+
+            location: "Traditionally identified with Sri Lanka",
+
+            association:
+            "Associated with Ravana's kingdom, the search for Sita and the final battle between Shri Ram and Ravana"
+        }
+    },
+
+
+    /* =========================
+       10. JANAKPUR
+    ========================= */
+
     janakpur: {
 
         name: "Janakpur",
@@ -531,12 +601,12 @@ const places = {
             heading: "जनकपुर",
 
             description:
-            "जनकपुर नेपाल में स्थित एक प्रसिद्ध धार्मिक और सांस्कृतिक नगर है। रामायण की परंपरा में इसे मिथिला की राजधानी और माता सीता की जन्मभूमि के रूप में माना जाता है। श्री राम और माता सीता के विवाह की कथा भी जनकपुर और मिथिला से गहराई से जुड़ी हुई है।",
+            "जनकपुर नेपाल में स्थित एक प्रसिद्ध धार्मिक और सांस्कृतिक नगर है। रामायण की परंपरा में इसे प्राचीन मिथिला से जोड़ा जाता है और माता सीता के जन्मस्थान के रूप में परंपरागत रूप से माना जाता है। श्री राम और माता सीता के विवाह की कथा भी जनकपुर और मिथिला से गहराई से जुड़ी हुई है।",
 
             location: "नेपाल",
 
             association:
-            "मिथिला और माता सीता से जुड़ा प्रमुख परंपरागत स्थान"
+            "मिथिला, माता सीता और श्री राम-सीता विवाह की परंपरा से जुड़ा प्रमुख स्थान"
         },
 
         en: {
@@ -549,17 +619,18 @@ const places = {
             location: "Nepal",
 
             association:
-            "A major traditional site associated with Mithila and Sita"
+            "A major traditional site associated with Mithila, Sita and the marriage of Shri Ram and Sita"
         }
     }
 
 };
 
 
-let currentLanguage = "hi";
+/* =========================================
+   GET PLACE FROM QR URL
+========================================= */
 
-
-function getPlace() {
+function getPlaceFromURL() {
 
     const params =
         new URLSearchParams(window.location.search);
@@ -575,10 +646,18 @@ function getPlace() {
 }
 
 
-const currentPlace = getPlace();
+const currentPlace =
+    getPlaceFromURL();
 
 
-function updatePage() {
+let currentLanguage = "hi";
+
+
+/* =========================================
+   DISPLAY PLACE
+========================================= */
+
+function displayPlace() {
 
     const place =
         places[currentPlace];
@@ -596,11 +675,16 @@ function updatePage() {
 }
 
 
+/* =========================================
+   LANGUAGE
+========================================= */
+
 function setLanguage(language) {
 
     stopVoice();
 
-    currentLanguage = language;
+    currentLanguage =
+        language;
 
     document.getElementById("hindiBtn")
         .classList.toggle(
@@ -627,11 +711,14 @@ function updateLanguage() {
     document.getElementById("heading").innerText =
         data.heading;
 
+
     document.getElementById("description").innerText =
         data.description;
 
+
     document.getElementById("location").innerText =
         data.location;
+
 
     document.getElementById("association").innerText =
         data.association;
@@ -668,12 +755,17 @@ function updateLanguage() {
 }
 
 
+/* =========================================
+   VOICE
+========================================= */
+
 function speak() {
 
     stopVoice();
 
     const data =
         places[currentPlace][currentLanguage];
+
 
     const text =
         data.heading +
@@ -690,12 +782,13 @@ function speak() {
 
     if (currentLanguage === "hi") {
 
-        speech.lang = "hi-IN";
+        speech.lang =
+            "hi-IN";
 
     } else {
 
-        speech.lang = "en-IN";
-
+        speech.lang =
+            "en-IN";
     }
 
 
@@ -708,37 +801,49 @@ function speak() {
         speechSynthesis.getVoices();
 
 
+    /* Try to find the requested Indian language voice */
+
     let voice =
-        voices.find(v =>
+        voices.find(
+            v =>
             v.lang.toLowerCase() ===
             speech.lang.toLowerCase()
         );
 
 
+    /* If exact voice isn't available,
+       try the same language */
+
     if (!voice) {
 
         voice =
-            voices.find(v =>
+            voices.find(
+                v =>
                 v.lang
                 .toLowerCase()
                 .startsWith(
                     currentLanguage
                 )
             );
-
     }
 
 
     if (voice) {
 
-        speech.voice = voice;
-
+        speech.voice =
+            voice;
     }
 
 
-    speechSynthesis.speak(speech);
+    speechSynthesis.speak(
+        speech
+    );
 }
 
+
+/* =========================================
+   STOP VOICE
+========================================= */
 
 function stopVoice() {
 
@@ -746,6 +851,8 @@ function stopVoice() {
 
 }
 
+
+/* Load voices when browser provides them */
 
 speechSynthesis.onvoiceschanged =
 function() {
@@ -755,10 +862,13 @@ function() {
 };
 
 
-updatePage();
+/* =========================================
+   START
+========================================= */
+
+displayPlace();
 
 </script>
 
 </body>
 </html>
-```

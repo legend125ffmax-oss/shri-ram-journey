@@ -7,120 +7,185 @@
 <title>Shri Ram Journey</title>
 
 <style>
+
 * {
     box-sizing: border-box;
 }
 
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #fff3d1, #ffd28a);
-    color: #3b2108;
+    font-family: Arial, Helvetica, sans-serif;
+    background:
+        linear-gradient(rgba(60,25,5,0.72), rgba(60,25,5,0.72)),
+        radial-gradient(circle at top, #f4c46b, #6b2708);
+    color: #3b1b08;
+    min-height: 100vh;
 }
 
+/* HEADER */
+
 header {
-    background: #8b2f00;
+    background:
+        linear-gradient(135deg, #7b2500, #b84b00, #7b2500);
     color: white;
     text-align: center;
-    padding: 25px 15px;
+    padding: 28px 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
 }
 
 header h1 {
     margin: 0;
-    font-size: 32px;
+    font-size: 34px;
+    letter-spacing: 1px;
 }
 
 header p {
-    margin-top: 8px;
+    margin: 8px 0 0;
     font-size: 16px;
+    opacity: 0.95;
 }
 
+/* MAIN */
+
 .container {
-    max-width: 900px;
-    margin: 25px auto;
-    padding: 15px;
+    width: 94%;
+    max-width: 950px;
+    margin: 30px auto;
 }
 
 .card {
-    background: white;
-    border-radius: 20px;
-    padding: 25px;
-    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+    background:
+        linear-gradient(rgba(255,248,226,0.97),
+                        rgba(255,238,194,0.97));
+    border-radius: 24px;
+    padding: 30px;
+    box-shadow:
+        0 15px 40px rgba(0,0,0,0.4);
+    border: 2px solid #d49332;
 }
+
+/* PLACE TITLE */
 
 .place {
     text-align: center;
 }
 
 .place h2 {
-    color: #8b2f00;
-    font-size: 32px;
-    margin-bottom: 5px;
+    color: #8b2d00;
+    font-size: 34px;
+    margin: 0;
 }
 
 .place small {
+    display: block;
+    margin-top: 7px;
     color: #76502d;
     font-size: 15px;
 }
 
+/* SYMBOL */
+
 .image-box {
-    height: 240px;
+    height: 210px;
     margin: 25px 0;
-    border-radius: 16px;
-    background: linear-gradient(135deg, #d88932, #f5c16c);
+    border-radius: 18px;
+
+    background:
+        radial-gradient(circle at center,
+        #ffd978,
+        #c45b0a 65%,
+        #702000);
+
     display: flex;
-    align-items: center;
     justify-content: center;
-    font-size: 70px;
+    align-items: center;
+
+    font-size: 80px;
+
+    box-shadow:
+        inset 0 0 30px rgba(255,255,255,0.25),
+        0 8px 20px rgba(0,0,0,0.25);
 }
+
+/* LANGUAGE BUTTONS */
 
 .buttons {
     display: flex;
     justify-content: center;
-    gap: 10px;
+    gap: 12px;
     flex-wrap: wrap;
-    margin-bottom: 25px;
+    margin-bottom: 28px;
 }
 
 button {
     border: none;
-    border-radius: 10px;
-    padding: 12px 20px;
+    border-radius: 12px;
+    padding: 13px 22px;
     font-size: 16px;
     cursor: pointer;
-    background: #8b2f00;
     color: white;
+    background: #8b2d00;
+    transition: 0.2s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
 }
 
 button:hover {
-    opacity: 0.85;
+    transform: translateY(-2px);
 }
 
 button.active {
     background: #d66b00;
 }
 
+/* CONTENT */
+
 .content {
-    font-size: 18px;
-    line-height: 1.8;
-    text-align: justify;
+    font-size: 17px;
+    line-height: 1.75;
 }
 
 .content h3 {
-    color: #8b2f00;
+    color: #8b2d00;
+    font-size: 25px;
+    margin-bottom: 12px;
 }
 
-.info {
-    background: #fff3d1;
-    border-left: 5px solid #d66b00;
-    padding: 15px;
+.section {
     margin-top: 20px;
-    border-radius: 8px;
 }
+
+.section-title {
+    font-weight: bold;
+    color: #8b2d00;
+    font-size: 18px;
+}
+
+.special {
+    background: #fff0c4;
+    border-left: 6px solid #d66b00;
+    padding: 16px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.famous {
+    background: rgba(255,255,255,0.65);
+    padding: 15px 20px;
+    border-radius: 12px;
+    margin-top: 10px;
+}
+
+.famous ul {
+    margin-bottom: 0;
+}
+
+/* VOICE */
 
 .listen {
-    margin-top: 25px;
     text-align: center;
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px solid #d9b06b;
 }
 
 .listen button:first-child {
@@ -132,17 +197,29 @@ button.active {
     margin-left: 8px;
 }
 
+/* FOOTER */
+
 footer {
     text-align: center;
     padding: 25px;
-    color: #69441f;
+    color: #ffe6b0;
     font-size: 14px;
 }
+
+/* MOBILE */
 
 @media(max-width:600px) {
 
     header h1 {
-        font-size: 25px;
+        font-size: 26px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .place h2 {
+        font-size: 28px;
     }
 
     .content {
@@ -150,22 +227,29 @@ footer {
     }
 
     .image-box {
-        height: 180px;
-        font-size: 55px;
+        height: 160px;
+        font-size: 60px;
     }
 
-    .card {
-        padding: 18px;
+    button {
+        padding: 11px 16px;
     }
 }
+
 </style>
 </head>
+
 
 <body>
 
 <header>
+
     <h1>🛕 Shri Ram Journey</h1>
-    <p>Explore places associated with the journey and life of Shri Ram</p>
+
+    <p>
+        Explore places associated with Shri Ram and the Ramayana tradition
+    </p>
+
 </header>
 
 
@@ -174,58 +258,145 @@ footer {
 <div class="card">
 
     <div class="place">
+
         <h2 id="placeName">Ayodhya</h2>
-        <small id="placeSubtitle">Uttar Pradesh, India</small>
+
+        <small id="placeSubtitle">
+            Uttar Pradesh, India
+        </small>
+
     </div>
+
 
     <div class="image-box" id="emoji">
         🛕
     </div>
 
+
+    <!-- LANGUAGE -->
+
     <div class="buttons">
 
-        <button id="hindiBtn"
-                class="active"
-                onclick="setLanguage('hi')">
+        <button
+            id="hindiBtn"
+            class="active"
+            onclick="setLanguage('hi')">
+
             🇮🇳 हिंदी
+
         </button>
 
-        <button id="englishBtn"
-                onclick="setLanguage('en')">
+
+        <button
+            id="englishBtn"
+            onclick="setLanguage('en')">
+
             🇬🇧 English
+
         </button>
 
     </div>
+
 
     <div class="content">
 
         <h3 id="heading"></h3>
 
+
         <p id="description"></p>
 
-        <div class="info">
 
-            <strong id="locationLabel"></strong>
-            <span id="location"></span>
+        <!-- CONNECTION -->
 
-            <br><br>
+        <div class="section">
 
-            <strong id="associationLabel"></strong>
-            <span id="association"></span>
+            <div class="section-title"
+                 id="connectionTitle">
+            </div>
+
+            <p id="connection"></p>
+
+        </div>
+
+
+        <!-- SPECIAL TODAY -->
+
+        <div class="section">
+
+            <div class="section-title"
+                 id="todayTitle">
+            </div>
+
+            <p id="today"></p>
+
+        </div>
+
+
+        <!-- FAMOUS PLACES -->
+
+        <div class="section">
+
+            <div class="section-title"
+                 id="famousTitle">
+            </div>
+
+            <div class="famous">
+
+                <ul id="famousList"></ul>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOD -->
+
+        <div class="section"
+             id="foodSection">
+
+            <div class="section-title"
+                 id="foodTitle">
+            </div>
+
+            <p id="food"></p>
+
+        </div>
+
+
+        <!-- SPECIAL MESSAGE -->
+
+        <div class="special">
+
+            <strong id="specialTitle"></strong>
+
+            <p id="specialMessage"></p>
 
         </div>
 
     </div>
 
+
+    <!-- VOICE -->
+
     <div class="listen">
 
         <button onclick="speak()">
-            🔊 <span id="listenText">सुनें</span>
+
+            🔊 <span id="listenText">
+                सुनें
+            </span>
+
         </button>
 
-        <button class="stop"
-                onclick="stopVoice()">
-            ⏹ <span id="stopText">रोकें</span>
+
+        <button
+            class="stop"
+            onclick="stopVoice()">
+
+            ⏹ <span id="stopText">
+                रोकें
+            </span>
+
         </button>
 
     </div>
@@ -236,399 +407,936 @@ footer {
 
 
 <footer>
-    © 2026 Shri Ram Journey | Educational Project
+
+    © 2026 Shri Ram Journey | Interactive QR Heritage Project
+
 </footer>
 
 
 <script>
 
+/* =========================================================
+   LOCATION DATABASE
+========================================================= */
+
 const places = {
 
-    /* =========================
-       1. AYODHYA
-    ========================= */
 
-    ayodhya: {
+/* =========================================================
+   AYODHYA
+========================================================= */
 
-        name: "Ayodhya",
-        subtitle: "Uttar Pradesh, India",
-        emoji: "🛕",
+ayodhya: {
 
-        hi: {
+    name: "🛕 Ayodhya",
+    subtitle: "Uttar Pradesh, India",
+    emoji: "🛕",
 
-            heading: "अयोध्या के बारे में",
+    hi: {
 
-            description:
-            "अयोध्या उत्तर प्रदेश में सरयू नदी के तट पर स्थित एक प्राचीन और महत्वपूर्ण नगर है। रामायण की परंपरा में इसे भगवान श्री राम की जन्मभूमि और प्राचीन कोशल राज्य की राजधानी माना जाता है। श्री राम का बचपन और युवावस्था अयोध्या से जुड़ा हुआ है। रामायण की कथा में अयोध्या से ही उनके वनवास की महत्वपूर्ण यात्रा प्रारंभ होती है। आज भी अयोध्या भारतीय संस्कृति और श्री राम से जुड़ी धार्मिक परंपराओं में अत्यंत महत्वपूर्ण स्थान रखती है।",
+        heading: "अयोध्या के बारे में",
 
-            location: "उत्तर प्रदेश, भारत",
+        description:
+        "अयोध्या उत्तर प्रदेश में सरयू नदी के किनारे स्थित एक प्राचीन नगर है। इसे परंपरागत रूप से भगवान राम की जन्मभूमि माना जाता है।",
 
-            association:
-            "श्री राम की जन्मभूमि और उनके जीवन तथा वनवास की कथा का प्रारंभिक स्थान"
-        },
+        connectionTitle: "🪔 राम जी से संबंध",
 
-        en: {
+        connection:
+        "अयोध्या राम जी का राज्य था। राम जी सीता जी और लक्ष्मण जी के साथ अयोध्या से 14 वर्ष के वनवास के लिए निकले थे। वनवास पूरा करने के बाद वे वापस अयोध्या लौटे।",
 
-            heading: "About Ayodhya",
+        todayTitle: "⭐ आज क्या विशेष है",
 
-            description:
-            "Ayodhya is an ancient and important city situated on the banks of the River Sarayu in Uttar Pradesh. In the Ramayana tradition, it is regarded as the birthplace of Shri Ram and the capital of the ancient kingdom of Kosala. Shri Ram's childhood and youth are associated with Ayodhya. According to the Ramayana tradition, an important part of his journey into exile began from Ayodhya. The city continues to hold an important place in Indian culture and traditions associated with Shri Ram.",
+        today:
+        "अयोध्या भगवान राम से जुड़े सबसे महत्वपूर्ण तीर्थ नगरों में से एक है। यह अपने मंदिरों, घाटों और रामायण की विरासत के लिए प्रसिद्ध है।",
 
-            location: "Uttar Pradesh, India",
+        famousTitle: "📍 आज के प्रसिद्ध स्थान",
 
-            association:
-            "Traditionally regarded as the birthplace of Shri Ram and the starting point of his exile"
-        }
+        famous: [
+            "राम मंदिर",
+            "हनुमान गढ़ी",
+            "कनक भवन",
+            "सरयू घाट",
+            "दशरथ भवन"
+        ],
+
+        foodTitle: "🍛 प्रसिद्ध भोजन",
+
+        food:
+        "अयोध्या पारंपरिक उत्तर भारतीय शाकाहारी भोजन, मिठाइयों और स्थानीय व्यंजनों के लिए प्रसिद्ध है।",
+
+        specialTitle: "🌟 विशेष संदेश",
+
+        special:
+        "अयोध्या राम जी की वनवास यात्रा के आरंभ और अंत का प्रतीक है — वे यहीं से निकले और 14 वर्ष बाद यहीं लौटे।"
+
     },
 
 
-    /* =========================
-       2. SHRINGVERPUR
-    ========================= */
+    en: {
 
-    shringverpur: {
+        heading: "About Ayodhya",
 
-        name: "Shringverpur",
-        subtitle: "Uttar Pradesh, India",
-        emoji: "🌊",
+        description:
+        "Ayodhya is an ancient city on the banks of the Sarayu River in Uttar Pradesh. It is traditionally regarded as the birthplace of Lord Ram.",
 
-        hi: {
+        connectionTitle: "🪔 Connection with Ram Ji",
 
-            heading: "श्रृंगवेरपुर",
+        connection:
+        "Ayodhya was the kingdom of Ram Ji. He left Ayodhya with Sita Ji and Lakshman Ji to begin his 14-year exile. After completing the exile, they returned to Ayodhya.",
 
-            description:
-            "श्रृंगवेरपुर को रामायण की परंपरा में श्री राम के वनवास के प्रारंभिक मार्ग से जोड़ा जाता है। यह स्थान वर्तमान उत्तर प्रदेश में प्रयागराज क्षेत्र के निकट माना जाता है। परंपरा के अनुसार यहाँ श्री राम की भेंट निषादराज गुह से हुई और गंगा नदी पार करने की कथा इससे जुड़ी है।",
+        todayTitle: "⭐ What is Special Today",
 
-            location: "उत्तर प्रदेश, भारत",
+        today:
+        "Ayodhya is one of the most important pilgrimage cities associated with Lord Ram. It is famous for its temples, ghats and Ramayana heritage.",
 
-            association:
-            "निषादराज गुह और गंगा पार करने की परंपरागत कथा से जुड़ा स्थान"
-        },
+        famousTitle: "📍 Famous Places Today",
 
-        en: {
+        famous: [
+            "Ram Mandir",
+            "Hanuman Garhi",
+            "Kanak Bhawan",
+            "Saryu Ghat",
+            "Dasharath Bhawan"
+        ],
 
-            heading: "Shringverpur",
+        foodTitle: "🍛 Famous Food",
 
-            description:
-            "Shringverpur is traditionally associated with the early part of Shri Ram's journey during exile. It is identified with a region near present-day Prayagraj in Uttar Pradesh. According to the Ramayana tradition, Shri Ram met Nishadraj Guha here, and the crossing of the River Ganga is associated with this place.",
+        food:
+        "Ayodhya is known for traditional North Indian vegetarian food, sweets and local snacks.",
 
-            location: "Uttar Pradesh, India",
+        specialTitle: "🌟 Special Message",
 
-            association:
-            "Traditionally associated with Nishadraj Guha and the crossing of the River Ganga"
-        }
-    },
+        special:
+        "Ayodhya represents the beginning and end of Ram Ji's exile journey — he left from here and returned here after 14 years."
 
-
-    /* =========================
-       3. PRAYAGRAJ
-    ========================= */
-
-    prayagraj: {
-
-        name: "Prayagraj",
-        subtitle: "Uttar Pradesh, India",
-        emoji: "🌊",
-
-        hi: {
-
-            heading: "प्रयागराज",
-
-            description:
-            "प्रयागराज गंगा, यमुना और परंपरा में सरस्वती से जुड़े त्रिवेणी संगम के लिए प्रसिद्ध है। रामायण की परंपरा में श्री राम, माता सीता और लक्ष्मण के महर्षि भारद्वाज के आश्रम में आने का वर्णन मिलता है। यह स्थान भारतीय संस्कृति और तीर्थ परंपरा में भी अत्यंत महत्वपूर्ण है।",
-
-            location: "उत्तर प्रदेश, भारत",
-
-            association:
-            "महर्षि भारद्वाज के आश्रम से जुड़ी रामायण परंपरा"
-        },
-
-        en: {
-
-            heading: "Prayagraj",
-
-            description:
-            "Prayagraj is famous for the Triveni Sangam, traditionally associated with the meeting of the Ganga, Yamuna and Saraswati. In the Ramayana tradition, Shri Ram, Sita and Lakshman are associated with the ashram of Sage Bharadwaja in this region. Prayagraj also holds an important place in Indian pilgrimage and culture.",
-
-            location: "Uttar Pradesh, India",
-
-            association:
-            "Traditionally associated with the ashram of Sage Bharadwaja"
-        }
-    },
-
-
-    /* =========================
-       4. CHITRAKOOT
-    ========================= */
-
-    chitrakoot: {
-
-        name: "Chitrakoot",
-        subtitle: "Uttar Pradesh / Madhya Pradesh",
-        emoji: "🏞️",
-
-        hi: {
-
-            heading: "चित्रकूट",
-
-            description:
-            "चित्रकूट श्री राम के वनवास की कथा में एक महत्वपूर्ण स्थान है। रामायण की परंपरा के अनुसार श्री राम, माता सीता और लक्ष्मण ने यहाँ वनवास का एक महत्वपूर्ण समय बिताया। भरत के श्री राम से मिलने आने की कथा भी चित्रकूट से जुड़ी हुई है।",
-
-            location: "उत्तर प्रदेश और मध्य प्रदेश की सीमा के पास",
-
-            association:
-            "वनवास के प्रारंभिक समय और भरत से भेंट की परंपरा"
-        },
-
-        en: {
-
-            heading: "Chitrakoot",
-
-            description:
-            "Chitrakoot is an important place in the traditional account of Shri Ram's exile. According to the Ramayana tradition, Shri Ram, Sita and Lakshman spent an important period of their exile here. The meeting between Bharat and Shri Ram is also traditionally associated with Chitrakoot.",
-
-            location: "Near the Uttar Pradesh–Madhya Pradesh border",
-
-            association:
-            "Associated with the early period of exile and the meeting with Bharat"
-        }
-    },
-
-
-    /* =========================
-       5. DANDAKARANYA
-    ========================= */
-
-    dandakaranya: {
-
-        name: "Dandakaranya",
-        subtitle: "Central India",
-        emoji: "🌳",
-
-        hi: {
-
-            heading: "दंडकारण्य",
-
-            description:
-            "दंडकारण्य रामायण की परंपरा में वर्णित एक विशाल वन क्षेत्र था। आधुनिक मानचित्र पर इसे मध्य भारत के कई क्षेत्रों से जोड़ा जाता है। श्री राम, सीता और लक्ष्मण के वनवास के दौरान इस वन क्षेत्र से गुजरने और यहाँ रहने की अनेक कथाएँ मिलती हैं।",
-
-            location: "मध्य भारत का विस्तृत क्षेत्र",
-
-            association:
-            "वनवास के दौरान यात्रा और निवास से जुड़ा विशाल वन क्षेत्र"
-        },
-
-        en: {
-
-            heading: "Dandakaranya",
-
-            description:
-            "Dandakaranya is described in the Ramayana tradition as a vast forest region. In modern geographical discussions, it is associated with several areas of central India. Many traditional accounts connect Shri Ram, Sita and Lakshman with travelling through and staying in this forest region during their exile.",
-
-            location: "A broad region of central India",
-
-            association:
-            "Associated with travel and residence during the period of exile"
-        }
-    },
-
-
-    /* =========================
-       6. PANCHAVATI
-    ========================= */
-
-    panchavati: {
-
-        name: "Panchavati / Nashik",
-        subtitle: "Maharashtra, India",
-        emoji: "🌳",
-
-        hi: {
-
-            heading: "पंचवटी",
-
-            description:
-            "पंचवटी महाराष्ट्र के नासिक क्षेत्र में गोदावरी नदी के पास स्थित एक स्थान है जिसे रामायण की परंपरा में श्री राम, माता सीता और लक्ष्मण के वनवास से जोड़ा जाता है। यहाँ उनके निवास की कथा मिलती है। सीता हरण से संबंधित महत्वपूर्ण घटनाएँ भी पंचवटी की परंपरा से जुड़ी हैं।",
-
-            location: "नासिक, महाराष्ट्र, भारत",
-
-            association:
-            "वनवास और सीता हरण से जुड़ी महत्वपूर्ण रामायण परंपराएँ"
-        },
-
-        en: {
-
-            heading: "Panchavati / Nashik",
-
-            description:
-            "Panchavati is a place in the Nashik region of Maharashtra, near the River Godavari. It is traditionally associated with the period when Shri Ram, Sita and Lakshman lived during their exile. Important events connected with the abduction of Sita are also traditionally associated with Panchavati.",
-
-            location: "Nashik, Maharashtra, India",
-
-            association:
-            "Associated with the period of exile and important events surrounding Sita's abduction"
-        }
-    },
-
-
-    /* =========================
-       7. KISHKINDHA
-    ========================= */
-
-    kishkindha: {
-
-        name: "Kishkindha / Hampi",
-        subtitle: "Karnataka, India",
-        emoji: "🐒",
-
-        hi: {
-
-            heading: "किष्किंधा",
-
-            description:
-            "किष्किंधा को रामायण की परंपरा में वानर राज्य के रूप में वर्णित किया गया है। आधुनिक समय में हम्पी और उसके आसपास के क्षेत्र को परंपरागत रूप से किष्किंधा से जोड़ा जाता है। इसी कथा-परंपरा में श्री राम की भेंट सुग्रीव और हनुमान से होती है और आगे सीता की खोज के लिए वानर सेना की सहायता मिलती है।",
-
-            location: "कर्नाटक, भारत",
-
-            association:
-            "परंपरागत रूप से सुग्रीव, हनुमान और वानर राज्य से जुड़ा स्थान"
-        },
-
-        en: {
-
-            heading: "Kishkindha / Hampi",
-
-            description:
-            "Kishkindha is described in the Ramayana tradition as the kingdom of the Vanaras. The Hampi region of present-day Karnataka is traditionally identified with Kishkindha. In this part of the story, Shri Ram meets Sugriva and Hanuman, and receives the help of the Vanara army in the search for Sita.",
-
-            location: "Karnataka, India",
-
-            association:
-            "Traditionally associated with Sugriva, Hanuman and the Vanara kingdom"
-        }
-    },
-
-
-    /* =========================
-       8. RAMESWARAM
-    ========================= */
-
-    rameswaram: {
-
-        name: "Rameswaram & Dhanushkodi",
-        subtitle: "Tamil Nadu, India",
-        emoji: "🌊",
-
-        hi: {
-
-            heading: "रामेश्वरम और धनुष्कोडी",
-
-            description:
-            "रामेश्वरम और धनुष्कोडी तमिलनाडु के समुद्री क्षेत्र में स्थित महत्वपूर्ण स्थान हैं। रामायण की परंपरा में यह क्षेत्र श्री राम की लंका की ओर यात्रा और समुद्र से जुड़े प्रसंगों के साथ जोड़ा जाता है। रामेश्वरम आज भी एक प्रसिद्ध तीर्थ स्थल है।",
-
-            location: "तमिलनाडु, भारत",
-
-            association:
-            "लंका की ओर यात्रा और समुद्र से जुड़े रामायण प्रसंगों की परंपरा"
-        },
-
-        en: {
-
-            heading: "Rameswaram & Dhanushkodi",
-
-            description:
-            "Rameswaram and Dhanushkodi are important places in the coastal region of Tamil Nadu. In the Ramayana tradition, this region is associated with Shri Ram's journey towards Lanka and events connected with the sea. Rameswaram is also an important pilgrimage destination.",
-
-            location: "Tamil Nadu, India",
-
-            association:
-            "Traditionally associated with the journey towards Lanka and events connected with the sea"
-        }
-    },
-
-
-    /* =========================
-       9. LANKA
-    ========================= */
-
-    lanka: {
-
-        name: "Lanka",
-        subtitle: "Traditionally identified with Sri Lanka",
-        emoji: "🏝️",
-
-        hi: {
-
-            heading: "लंका",
-
-            description:
-            "रामायण की परंपरा में लंका को रावण के राज्य के रूप में वर्णित किया गया है। सीता माता के हरण के बाद उन्हें लंका ले जाया गया और श्री राम ने सीता की खोज करते हुए समुद्र पार करके लंका की ओर प्रस्थान किया। रामायण की कथा का अंतिम और महत्वपूर्ण युद्ध भी लंका से जुड़ा हुआ है, जहाँ श्री राम और रावण के बीच युद्ध हुआ। वर्तमान समय में लंका की पहचान परंपरागत रूप से श्रीलंका से की जाती है।",
-
-            location: "श्रीलंका से परंपरागत रूप से संबद्ध",
-
-            association:
-            "रावण का राज्य, सीता की खोज और राम-रावण युद्ध से जुड़ा प्रमुख रामायण स्थान"
-        },
-
-        en: {
-
-            heading: "Lanka",
-
-            description:
-            "In the Ramayana tradition, Lanka is described as the kingdom of Ravana. After Sita was abducted, she was taken to Lanka, and Shri Ram travelled towards Lanka after crossing the sea in the traditional account. The major final battle between Shri Ram and Ravana is also associated with Lanka. In modern tradition, Lanka is commonly identified with Sri Lanka, although the exact historical and geographical identification is a matter of tradition and scholarly discussion.",
-
-            location: "Traditionally identified with Sri Lanka",
-
-            association:
-            "Associated with Ravana's kingdom, the search for Sita and the final battle between Shri Ram and Ravana"
-        }
-    },
-
-
-    /* =========================
-       10. JANAKPUR
-    ========================= */
-
-    janakpur: {
-
-        name: "Janakpur",
-        subtitle: "Nepal",
-        emoji: "🏛️",
-
-        hi: {
-
-            heading: "जनकपुर",
-
-            description:
-            "जनकपुर नेपाल में स्थित एक प्रसिद्ध धार्मिक और सांस्कृतिक नगर है। रामायण की परंपरा में इसे प्राचीन मिथिला से जोड़ा जाता है और माता सीता के जन्मस्थान के रूप में परंपरागत रूप से माना जाता है। श्री राम और माता सीता के विवाह की कथा भी जनकपुर और मिथिला से गहराई से जुड़ी हुई है।",
-
-            location: "नेपाल",
-
-            association:
-            "मिथिला, माता सीता और श्री राम-सीता विवाह की परंपरा से जुड़ा प्रमुख स्थान"
-        },
-
-        en: {
-
-            heading: "Janakpur",
-
-            description:
-            "Janakpur is a famous religious and cultural city in Nepal. In the Ramayana tradition, it is associated with the ancient region of Mithila and is traditionally regarded as the birthplace of Sita. The story of the marriage of Shri Ram and Sita is also deeply associated with Janakpur and Mithila.",
-
-            location: "Nepal",
-
-            association:
-            "A major traditional site associated with Mithila, Sita and the marriage of Shri Ram and Sita"
-        }
     }
+
+},
+
+
+/* =========================================================
+   SRINGAVERAPURA
+========================================================= */
+
+shringverpur: {
+
+    name: "🌊 Sringaverapura",
+    subtitle: "Uttar Pradesh, India",
+    emoji: "🌊",
+
+    hi: {
+
+        heading: "श्रृंगवेरपुर के बारे में",
+
+        description:
+        "श्रृंगवेरपुर गंगा नदी के पास स्थित एक प्राचीन बस्ती थी, जिसे परंपरागत रूप से उत्तर प्रदेश के वर्तमान सिंगरौर क्षेत्र से जोड़ा जाता है।",
+
+        connectionTitle: "🪔 राम जी से संबंध",
+
+        connection:
+        "वनवास के दौरान अयोध्या छोड़ने के बाद राम जी, सीता जी और लक्ष्मण जी श्रृंगवेरपुर पहुँचे। रामायण की परंपरा इस स्थान को निषादराज गुह से जोड़ती है, जिन्होंने उनका स्वागत किया और उनकी सहायता की।",
+
+        todayTitle: "⭐ आज क्या विशेष है",
+
+        today:
+        "यह क्षेत्र अपने प्राचीन पुरातात्विक अवशेषों और रामायण परंपरा से जुड़े होने के कारण महत्वपूर्ण है।",
+
+        famousTitle: "📍 प्रसिद्ध स्थान / चीजें",
+
+        famous: [
+            "प्राचीन पुरातात्विक स्थल",
+            "गंगा नदी और आसपास के घाट",
+            "निषादराज गुह से जुड़े स्थान"
+        ],
+
+        foodTitle: "🍛 प्रसिद्ध भोजन",
+
+        food:
+        "इस स्थान के लिए विशेष भोजन की जानकारी उपलब्ध नहीं है।",
+
+        specialTitle: "🌟 विशेष संदेश",
+
+        special:
+        "श्रृंगवेरपुर को राम जी की वनवास यात्रा के एक महत्वपूर्ण प्रारंभिक पड़ाव के रूप में याद किया जाता है।"
+
+    },
+
+
+    en: {
+
+        heading: "About Sringaverapura",
+
+        description:
+        "Sringaverapura was an ancient settlement situated near the Ganga River, traditionally identified with the present-day Singraur area of Uttar Pradesh.",
+
+        connectionTitle: "🪔 Connection with Ram Ji",
+
+        connection:
+        "During his exile, Ram Ji, along with Sita Ji and Lakshman Ji, reached Sringaverapura after leaving Ayodhya. The Ramayana tradition connects this place with Nishadraj Guha, who welcomed and helped them.",
+
+        todayTitle: "⭐ What is Special Today",
+
+        today:
+        "The area is important for its ancient archaeological remains and its connection with the Ramayana tradition.",
+
+        famousTitle: "📍 Famous Places / Things Today",
+
+        famous: [
+            "Ancient archaeological site",
+            "Ganga River and nearby ghats",
+            "Places associated with Nishadraj Guha"
+        ],
+
+        foodTitle: "🍛 Famous Food",
+
+        food:
+        "Specific food information for this location is not included in the project content.",
+
+        specialTitle: "🌟 Special Point",
+
+        special:
+        "Sringaverapura is remembered as an important early stop in Ram Ji's journey into exile."
+
+    }
+
+},
+
+
+/* =========================================================
+   PRAYAG
+========================================================= */
+
+prayagraj: {
+
+    name: "🛕 Prayag",
+    subtitle: "Prayagraj, Uttar Pradesh",
+    emoji: "🛕",
+
+    hi: {
+
+        heading: "प्रयाग के बारे में",
+
+        description:
+        "प्रयाग, जिसे अब प्रयागराज के नाम से जाना जाता है, उत्तर प्रदेश का एक ऐतिहासिक नगर है। यह त्रिवेणी संगम के लिए प्रसिद्ध है, जहाँ गंगा, यमुना और परंपरागत रूप से मानी जाने वाली सरस्वती का संगम माना जाता है।",
+
+        connectionTitle: "🪔 राम जी से संबंध",
+
+        connection:
+        "वनवास के दौरान राम जी, सीता जी और लक्ष्मण जी प्रयाग पहुँचे और ऋषि भारद्वाज के आश्रम गए। ऋषि भारद्वाज ने उन्हें चित्रकूट की ओर जाने का मार्ग बताया।",
+
+        todayTitle: "⭐ आज क्या विशेष है",
+
+        today:
+        "प्रयागराज एक महत्वपूर्ण तीर्थ और सांस्कृतिक केंद्र है, विशेष रूप से त्रिवेणी संगम के कारण।",
+
+        famousTitle: "📍 आज के प्रसिद्ध स्थान",
+
+        famous: [
+            "त्रिवेणी संगम",
+            "भारद्वाज आश्रम",
+            "इलाहाबाद किला",
+            "बड़े हनुमान मंदिर"
+        ],
+
+        foodTitle: "🍛 प्रसिद्ध भोजन",
+
+        food:
+        "प्रयागराज में पारंपरिक उत्तर भारतीय भोजन और स्थानीय मिठाइयाँ प्रसिद्ध हैं।",
+
+        specialTitle: "🌟 विशेष संदेश",
+
+        special:
+        "प्रयाग राम जी की यात्रा का एक महत्वपूर्ण पड़ाव था, जहाँ उन्हें आगे चित्रकूट जाने के लिए मार्गदर्शन मिला।"
+
+    },
+
+
+    en: {
+
+        heading: "About Prayag",
+
+        description:
+        "Prayag, now known as Prayagraj, is a historic city in Uttar Pradesh. It is famous for the Triveni Sangam, the meeting point of the Ganga, Yamuna and traditionally believed Saraswati rivers.",
+
+        connectionTitle: "🪔 Connection with Ram Ji",
+
+        connection:
+        "During his exile, Ram Ji, Sita Ji and Lakshman Ji travelled to Prayag and visited the ashram of Sage Bharadwaj. Sage Bharadwaj guided them towards Chitrakoot.",
+
+        todayTitle: "⭐ What is Special Today",
+
+        today:
+        "Prayagraj is an important pilgrimage and cultural centre, especially because of the Triveni Sangam.",
+
+        famousTitle: "📍 Famous Places Today",
+
+        famous: [
+            "Triveni Sangam",
+            "Bharadwaj Ashram",
+            "Allahabad Fort",
+            "Bade Hanuman Mandir"
+        ],
+
+        foodTitle: "🍛 Famous Food",
+
+        food:
+        "Prayagraj is known for traditional North Indian food and local sweets.",
+
+        specialTitle: "🌟 Special Point",
+
+        special:
+        "Prayag was an important stop where Ram Ji received guidance before continuing towards Chitrakoot."
+
+    }
+
+},
+
+
+/* =========================================================
+   CHITRAKOOT
+========================================================= */
+
+chitrakoot: {
+
+    name: "🌳 Chitrakoot",
+    subtitle: "Uttar Pradesh / Madhya Pradesh",
+    emoji: "🌳",
+
+    hi: {
+
+        heading: "चित्रकूट के बारे में",
+
+        description:
+        "चित्रकूट रामायण से जुड़ा एक सुंदर तीर्थ नगर है। यह विंध्य क्षेत्र में उत्तर प्रदेश और मध्य प्रदेश की सीमा पर स्थित है।",
+
+        connectionTitle: "🪔 राम जी से संबंध",
+
+        connection:
+        "अपने 14 वर्ष के वनवास के दौरान राम जी, सीता जी और लक्ष्मण जी ने चित्रकूट में महत्वपूर्ण समय बिताया। वे वन में रहे और मंदाकिनी नदी के दर्शन किए।",
+
+        todayTitle: "⭐ आज क्या विशेष है",
+
+        today:
+        "चित्रकूट अपने आध्यात्मिक महत्व, जंगलों, पहाड़ियों, नदियों और रामायण परंपरा से जुड़े अनेक मंदिरों के लिए प्रसिद्ध है।",
+
+        famousTitle: "📍 आज के प्रसिद्ध स्थान",
+
+        famous: [
+            "रामघाट",
+            "कामदगिरि",
+            "हनुमान धारा",
+            "गुप्त गोदावरी",
+            "सती अनुसूया आश्रम",
+            "मंदाकिनी नदी"
+        ],
+
+        foodTitle: "🍛 प्रसिद्ध भोजन",
+
+        food:
+        "चित्रकूट में पारंपरिक भारतीय भोजन और स्थानीय व्यंजन मिलते हैं।",
+
+        specialTitle: "🌟 विशेष संदेश",
+
+        special:
+        "चित्रकूट वनवास के दौरान राम जी के जीवन से जुड़े सबसे महत्वपूर्ण स्थानों में से एक है।"
+
+    },
+
+
+    en: {
+
+        heading: "About Chitrakoot",
+
+        description:
+        "Chitrakoot is a beautiful pilgrimage town associated with the Ramayana. It is located in the Vindhya region, on the Uttar Pradesh–Madhya Pradesh border.",
+
+        connectionTitle: "🪔 Connection with Ram Ji",
+
+        connection:
+        "During his 14-year exile, Ram Ji, Sita Ji and Lakshman Ji spent a significant period in Chitrakoot. They lived in the forest and visited the Mandakini River.",
+
+        todayTitle: "⭐ What is Special Today",
+
+        today:
+        "Chitrakoot is famous for its spiritual importance, forests, hills, rivers and many temples connected with the Ramayana tradition.",
+
+        famousTitle: "📍 Famous Places Today",
+
+        famous: [
+            "Ramghat",
+            "Kamadgiri",
+            "Hanuman Dhara",
+            "Gupt Godavari",
+            "Sati Anasuya Ashram",
+            "Mandakini River"
+        ],
+
+        foodTitle: "🍛 Famous Food",
+
+        food:
+        "Chitrakoot offers traditional Indian food and local dishes.",
+
+        specialTitle: "🌟 Special Point",
+
+        special:
+        "Chitrakoot is one of the most important places associated with Ram Ji's life during exile."
+
+    }
+
+},
+
+
+/* =========================================================
+   DANDAKARANYA
+========================================================= */
+
+dandakaranya: {
+
+    name: "🌲 Dandakaranya",
+    subtitle: "Central and Southern India",
+    emoji: "🌲",
+
+    hi: {
+
+        heading: "दंडकारण्य के बारे में",
+
+        description:
+        "दंडकारण्य रामायण में वर्णित एक विशाल वन क्षेत्र था। यह वर्तमान मध्य और दक्षिण भारत के कुछ क्षेत्रों में फैला हुआ माना जाता है।",
+
+        connectionTitle: "🪔 राम जी से संबंध",
+
+        connection:
+        "वनवास के दौरान राम जी, सीता जी और लक्ष्मण जी दंडकारण्य के जंगलों से होकर गुजरे। उन्होंने कई ऋषियों से मुलाकात की और वन में जीवन बिताया।",
+
+        todayTitle: "⭐ आज क्या विशेष है",
+
+        today:
+        "यह क्षेत्र अपने जंगलों, जनजातीय संस्कृति, नदियों और प्राकृतिक सुंदरता के लिए जाना जाता है।",
+
+        famousTitle: "📍 प्रसिद्ध स्थान / चीजें",
+
+        famous: [
+            "घने वन क्षेत्र",
+            "जनजातीय सांस्कृतिक क्षेत्र",
+            "झरने और नदियाँ",
+            "वन्यजीव और प्राकृतिक दृश्य"
+        ],
+
+        foodTitle: "🍛 प्रसिद्ध भोजन",
+
+        food:
+        "दंडकारण्य एक विशाल क्षेत्र है, इसलिए यहाँ अलग-अलग क्षेत्रों के स्थानीय भोजन मिलते हैं।",
+
+        specialTitle: "🌟 विशेष संदेश",
+
+        special:
+        "दंडकारण्य राम जी के वनवास की लंबी वन यात्रा का प्रतीक है।"
+
+    },
+
+
+    en: {
+
+        heading: "About Dandakaranya",
+
+        description:
+        "Dandakaranya was a vast forest region mentioned in the Ramayana. It covered parts of present-day central and southern India.",
+
+        connectionTitle: "🪔 Connection with Ram Ji",
+
+        connection:
+        "During their exile, Ram Ji, Sita Ji and Lakshman Ji travelled through the forests of Dandakaranya. They met several sages and lived in the forest.",
+
+        todayTitle: "⭐ What is Special Today",
+
+        today:
+        "The region is known for its forests, tribal culture, rivers and natural beauty.",
+
+        famousTitle: "📍 Famous Places / Things Today",
+
+        famous: [
+            "Dense forest regions",
+            "Tribal cultural areas",
+            "Waterfalls and rivers",
+            "Wildlife and natural landscapes"
+        ],
+
+        foodTitle: "🍛 Famous Food",
+
+        food:
+        "Dandakaranya is a large region with different local cuisines across its areas.",
+
+        specialTitle: "🌟 Special Point",
+
+        special:
+        "Dandakaranya represents the long forest journey of Ram Ji during his exile."
+
+    }
+
+},
+
+
+/* =========================================================
+   PANCHAVATI
+========================================================= */
+
+panchavati: {
+
+    name: "🌿 Panchavati / Nashik",
+    subtitle: "Maharashtra, India",
+    emoji: "🌿",
+
+    hi: {
+
+        heading: "पंचवटी / नासिक के बारे में",
+
+        description:
+        "पंचवटी महाराष्ट्र के नासिक का एक महत्वपूर्ण क्षेत्र है, जो गोदावरी नदी के पास स्थित है।",
+
+        connectionTitle: "🪔 राम जी से संबंध",
+
+        connection:
+        "राम जी, सीता जी और लक्ष्मण जी ने अपने वनवास के दौरान पंचवटी में निवास किया। रामायण की कई महत्वपूर्ण घटनाएँ परंपरागत रूप से इस स्थान से जुड़ी हैं, जिनमें सीता जी का रावण द्वारा हरण भी शामिल है।",
+
+        todayTitle: "⭐ आज क्या विशेष है",
+
+        today:
+        "पंचवटी एक प्रमुख तीर्थ क्षेत्र है और अपने मंदिरों तथा रामायण से जुड़े होने के लिए प्रसिद्ध है।",
+
+        famousTitle: "📍 आज के प्रसिद्ध स्थान",
+
+        famous: [
+            "राम कुंड",
+            "कालाराम मंदिर",
+            "सीता गुफा",
+            "पंचवटी क्षेत्र",
+            "गोदावरी नदी के घाट"
+        ],
+
+        foodTitle: "🍛 प्रसिद्ध भोजन",
+
+        food:
+        "नासिक क्षेत्र अपने पारंपरिक महाराष्ट्रीयन भोजन और स्थानीय व्यंजनों के लिए जाना जाता है।",
+
+        specialTitle: "🌟 विशेष संदेश",
+
+        special:
+        "पंचवटी वनवास के दौरान राम जी, सीता जी और लक्ष्मण जी से जुड़े सबसे महत्वपूर्ण स्थानों में से एक है।"
+
+    },
+
+
+    en: {
+
+        heading: "About Panchavati / Nashik",
+
+        description:
+        "Panchavati is an important area of Nashik, Maharashtra, situated near the Godavari River.",
+
+        connectionTitle: "🪔 Connection with Ram Ji",
+
+        connection:
+        "Ram Ji, Sita Ji and Lakshman Ji lived at Panchavati during their exile. Many important events of the Ramayana are traditionally associated with this place, including Sita Ji's abduction by Ravana.",
+
+        todayTitle: "⭐ What is Special Today",
+
+        today:
+        "Panchavati is a major pilgrimage area and is famous for its temples and connection with the Ramayana.",
+
+        famousTitle: "📍 Famous Places Today",
+
+        famous: [
+            "Ram Kund",
+            "Kalaram Temple",
+            "Sita Gufa",
+            "Panchavati area",
+            "Godavari River ghats"
+        ],
+
+        foodTitle: "🍛 Famous Food",
+
+        food:
+        "Nashik is known for traditional Maharashtrian food and local dishes.",
+
+        specialTitle: "🌟 Special Point",
+
+        special:
+        "Panchavati is one of the most important places connected with Ram Ji, Sita Ji and Lakshman Ji during their exile."
+
+    }
+
+},
+
+
+/* =========================================================
+   KISHKINDHA
+========================================================= */
+
+kishkindha: {
+
+    name: "🐒 Kishkindha / Hampi",
+    subtitle: "Karnataka, India",
+    emoji: "🐒",
+
+    hi: {
+
+        heading: "किष्किंधा के बारे में",
+
+        description:
+        "किष्किंधा रामायण में वानरों से जुड़ा प्राचीन राज्य था। इसे परंपरागत रूप से कर्नाटक के हम्पी क्षेत्र से जोड़ा जाता है।",
+
+        connectionTitle: "🪔 राम जी से संबंध",
+
+        connection:
+        "राम जी की भेंट यहाँ हनुमान जी और सुग्रीव से हुई। राम जी ने सुग्रीव की सहायता की और वानर सेना ने सीता जी की खोज में राम जी की सहायता की।",
+
+        todayTitle: "⭐ आज क्या विशेष है",
+
+        today:
+        "हम्पी क्षेत्र अपने प्राचीन स्मारकों, चट्टानी पहाड़ियों और मंदिरों के लिए प्रसिद्ध है।",
+
+        famousTitle: "📍 आज के प्रसिद्ध स्थान",
+
+        famous: [
+            "हम्पी",
+            "अंजनाद्री पहाड़ी",
+            "तुंगभद्रा नदी",
+            "विरुपाक्ष मंदिर",
+            "मतंग पहाड़ी"
+        ],
+
+        foodTitle: "🍛 प्रसिद्ध भोजन",
+
+        food:
+        "हम्पी और कर्नाटक क्षेत्र में पारंपरिक दक्षिण भारतीय भोजन और स्थानीय व्यंजन प्रसिद्ध हैं।",
+
+        specialTitle: "🌟 विशेष संदेश",
+
+        special:
+        "किष्किंधा को उस स्थान के रूप में याद किया जाता है जहाँ राम जी की भेंट हनुमान जी से हुई।"
+
+    },
+
+
+    en: {
+
+        heading: "About Kishkindha",
+
+        description:
+        "Kishkindha is the ancient kingdom associated with the Vanaras in the Ramayana. It is traditionally connected with the Hampi region of Karnataka.",
+
+        connectionTitle: "🪔 Connection with Ram Ji",
+
+        connection:
+        "Ram Ji met Hanuman Ji and Sugriva here. Ram helped Sugriva, and the Vanara army helped Ram search for Sita Ji.",
+
+        todayTitle: "⭐ What is Special Today",
+
+        today:
+        "The Hampi region is famous for its ancient monuments, rocky hills and temples.",
+
+        famousTitle: "📍 Famous Places Today",
+
+        famous: [
+            "Hampi",
+            "Anjanadri Hill",
+            "Tungabhadra River",
+            "Virupaksha Temple",
+            "Matanga Hill"
+        ],
+
+        foodTitle: "🍛 Famous Food",
+
+        food:
+        "Hampi and Karnataka are known for traditional South Indian food and local dishes.",
+
+        specialTitle: "🌟 Special Point",
+
+        special:
+        "Kishkindha is remembered as the place where Ram Ji met Hanuman Ji."
+
+    }
+
+},
+
+
+/* =========================================================
+   RAMESWARAM
+========================================================= */
+
+rameswaram: {
+
+    name: "🌊 Rameswaram",
+    subtitle: "Tamil Nadu, India",
+    emoji: "🌊",
+
+    hi: {
+
+        heading: "रामेश्वरम के बारे में",
+
+        description:
+        "रामेश्वरम तमिलनाडु में पंबन द्वीप पर स्थित एक प्रसिद्ध तीर्थ नगर है, जो भारत के दक्षिणी तट के पास है।",
+
+        connectionTitle: "🪔 राम जी से संबंध",
+
+        connection:
+        "रामायण की परंपरा के अनुसार राम जी वानर सेना के साथ लंका की ओर जाने की तैयारी करते हुए दक्षिणी तट पर पहुँचे। इस क्षेत्र को परंपरागत रूप से राम सेतु से जोड़ा जाता है।",
+
+        todayTitle: "⭐ आज क्या विशेष है",
+
+        today:
+        "रामेश्वरम भारत के महत्वपूर्ण तीर्थ स्थलों में से एक है और अपने मंदिरों तथा सुंदर समुद्री वातावरण के लिए प्रसिद्ध है।",
+
+        famousTitle: "📍 आज के प्रसिद्ध स्थान",
+
+        famous: [
+            "रामनाथस्वामी मंदिर",
+            "पंबन ब्रिज",
+            "धनुष्कोडी",
+            "अग्नि तीर्थम",
+            "राम सेतु क्षेत्र"
+        ],
+
+        foodTitle: "🍛 प्रसिद्ध भोजन",
+
+        food:
+        "रामेश्वरम में पारंपरिक दक्षिण भारतीय भोजन और समुद्री तटीय क्षेत्र के स्थानीय व्यंजन मिलते हैं।",
+
+        specialTitle: "🌟 विशेष संदेश",
+
+        special:
+        "रामेश्वरम को परंपरागत रूप से लंका की ओर यात्रा और राम सेतु से जोड़ा जाता है।"
+
+    },
+
+
+    en: {
+
+        heading: "About Rameswaram",
+
+        description:
+        "Rameswaram is a famous pilgrimage town on Pamban Island in Tamil Nadu, near the southern coast of India.",
+
+        connectionTitle: "🪔 Connection with Ram Ji",
+
+        connection:
+        "According to the Ramayana tradition, Ram Ji reached the southern coast with the Vanara army while preparing to travel to Lanka. The tradition associates the area with the Ram Setu.",
+
+        todayTitle: "⭐ What is Special Today",
+
+        today:
+        "Rameswaram is one of India's important pilgrimage destinations and is famous for its temples and beautiful coastal surroundings.",
+
+        famousTitle: "📍 Famous Places Today",
+
+        famous: [
+            "Ramanathaswamy Temple",
+            "Pamban Bridge",
+            "Dhanushkodi",
+            "Agni Theertham",
+            "Ram Setu area"
+        ],
+
+        foodTitle: "🍛 Famous Food",
+
+        food:
+        "Rameswaram offers traditional South Indian food and local coastal dishes.",
+
+        specialTitle: "🌟 Special Point",
+
+        special:
+        "Rameswaram is traditionally associated with the journey towards Lanka and the Ram Setu."
+
+    }
+
+},
+
+
+/* =========================================================
+   LANKA
+========================================================= */
+
+lanka: {
+
+    name: "🏝️ Lanka",
+    subtitle: "Traditionally associated with Sri Lanka",
+    emoji: "🏝️",
+
+    hi: {
+
+        heading: "लंका के बारे में",
+
+        description:
+        "रामायण में लंका को रावण द्वारा शासित द्वीप राज्य के रूप में वर्णित किया गया है। इसे परंपरागत रूप से वर्तमान श्रीलंका से जोड़ा जाता है।",
+
+        connectionTitle: "🪔 राम जी से संबंध",
+
+        connection:
+        "राम जी की सेना सीता जी को बचाने के लिए लंका की ओर गई। राम जी ने रावण से युद्ध किया और उसे पराजित किया, जिसके बाद सीता जी राम जी से पुनः मिलीं।",
+
+        todayTitle: "⭐ आज क्या विशेष है",
+
+        today:
+        "श्रीलंका अपने सुंदर समुद्र तटों, जंगलों, पहाड़ों, प्राचीन नगरों और सांस्कृतिक विरासत के लिए प्रसिद्ध है।",
+
+        famousTitle: "📍 आज के प्रसिद्ध स्थान",
+
+        famous: [
+            "सिगिरिया",
+            "कैंडी",
+            "गाले",
+            "कोलंबो",
+            "प्राचीन अनुराधापुर"
+        ],
+
+        foodTitle: "🍛 प्रसिद्ध भोजन",
+
+        food:
+        "श्रीलंका अपने पारंपरिक चावल, करी और विभिन्न स्थानीय व्यंजनों के लिए प्रसिद्ध है।",
+
+        specialTitle: "🌟 विशेष संदेश",
+
+        special:
+        "लंका राम जी की वनवास यात्रा के अंतिम महान युद्ध का प्रतीक है।"
+
+    },
+
+
+    en: {
+
+        heading: "About Lanka",
+
+        description:
+        "Lanka is the island kingdom ruled by Ravana in the Ramayana. It is traditionally associated with present-day Sri Lanka.",
+
+        connectionTitle: "🪔 Connection with Ram Ji",
+
+        connection:
+        "Ram Ji's army crossed towards Lanka to rescue Sita Ji. Ram Ji fought Ravana and defeated him, after which Sita Ji was reunited with Ram Ji.",
+
+        todayTitle: "⭐ What is Special Today",
+
+        today:
+        "Sri Lanka is famous for its beautiful beaches, forests, mountains, ancient cities and cultural heritage.",
+
+        famousTitle: "📍 Famous Places Today",
+
+        famous: [
+            "Sigiriya",
+            "Kandy",
+            "Galle",
+            "Colombo",
+            "Ancient Anuradhapura"
+        ],
+
+        foodTitle: "🍛 Famous Food",
+
+        food:
+        "Sri Lanka is known for traditional rice, curry and many local dishes.",
+
+        specialTitle: "🌟 Special Point",
+
+        special:
+        "Lanka represents the final great battle of Ram Ji's exile journey."
+
+    }
+
+},
+
+
+/* =========================================================
+   JANAKPUR
+========================================================= */
+
+janakpur: {
+
+    name: "🏛️ Janakpur",
+    subtitle: "Nepal",
+    emoji: "🏛️",
+
+    hi: {
+
+        heading: "जनकपुर के बारे में",
+
+        description:
+        "जनकपुर नेपाल का एक प्रसिद्ध धार्मिक और सांस्कृतिक नगर है, जिसे परंपरागत रूप से प्राचीन मिथिला से जोड़ा जाता है।",
+
+        connectionTitle: "🪔 राम जी से संबंध",
+
+        connection:
+        "रामायण की परंपरा में जनकपुर माता सीता और मिथिला से जुड़ा हुआ है। राम जी और सीता जी के विवाह की कथा जनकपुर और मिथिला से गहराई से जुड़ी है।",
+
+        todayTitle: "⭐ आज क्या विशेष है",
+
+        today:
+        "जनकपुर अपने मंदिरों, धार्मिक परंपराओं और मिथिला संस्कृति के लिए प्रसिद्ध है।",
+
+        famousTitle: "📍 आज के प्रसिद्ध स्थान",
+
+        famous: [
+            "जानकी मंदिर",
+            "विवाह मंडप",
+            "मिथिला सांस्कृतिक स्थल"
+        ],
+
+        foodTitle: "🍛 प्रसिद्ध भोजन",
+
+        food:
+        "जनकपुर में पारंपरिक नेपाली और मैथिली भोजन तथा स्थानीय मिठाइयाँ प्रसिद्ध हैं।",
+
+        specialTitle: "🌟 विशेष संदेश",
+
+        special:
+        "जनकपुर राम जी और सीता जी के विवाह की रामायण परंपरा से जुड़ा प्रमुख स्थान है।"
+
+    },
+
+
+    en: {
+
+        heading: "About Janakpur",
+
+        description:
+        "Janakpur is a famous religious and cultural city in Nepal, traditionally associated with the ancient region of Mithila.",
+
+        connectionTitle: "🪔 Connection with Ram Ji",
+
+        connection:
+        "In the Ramayana tradition, Janakpur is associated with Sita Ji and Mithila. The story of the marriage of Ram Ji and Sita Ji is deeply connected with Janakpur and Mithila.",
+
+        todayTitle: "⭐ What is Special Today",
+
+        today:
+        "Janakpur is famous for its temples, religious traditions and Mithila culture.",
+
+        famousTitle: "📍 Famous Places Today",
+
+        famous: [
+            "Janaki Temple",
+            "Vivah Mandap",
+            "Mithila cultural sites"
+        ],
+
+        foodTitle: "🍛 Famous Food",
+
+        food:
+        "Janakpur is known for traditional Nepali and Maithili food and local sweets.",
+
+        specialTitle: "🌟 Special Point",
+
+        special:
+        "Janakpur is an important place associated with the Ramayana tradition of the marriage of Ram Ji and Sita Ji."
+
+    }
+
+}
 
 };
 
 
-/* =========================================
-   GET PLACE FROM QR URL
-========================================= */
+/* =========================================================
+   GET LOCATION FROM QR URL
+========================================================= */
 
 function getPlaceFromURL() {
 
@@ -653,31 +1361,31 @@ const currentPlace =
 let currentLanguage = "hi";
 
 
-/* =========================================
-   DISPLAY PLACE
-========================================= */
+/* =========================================================
+   DISPLAY LOCATION
+========================================================= */
 
 function displayPlace() {
 
     const place =
         places[currentPlace];
 
-    document.getElementById("placeName").innerText =
-        place.name;
+    document.getElementById("placeName")
+        .innerText = place.name;
 
-    document.getElementById("placeSubtitle").innerText =
-        place.subtitle;
+    document.getElementById("placeSubtitle")
+        .innerText = place.subtitle;
 
-    document.getElementById("emoji").innerText =
-        place.emoji;
+    document.getElementById("emoji")
+        .innerText = place.emoji;
 
     updateLanguage();
 }
 
 
-/* =========================================
-   LANGUAGE
-========================================= */
+/* =========================================================
+   CHANGE LANGUAGE
+========================================================= */
 
 function setLanguage(language) {
 
@@ -702,62 +1410,102 @@ function setLanguage(language) {
 }
 
 
+/* =========================================================
+   UPDATE PAGE
+========================================================= */
+
 function updateLanguage() {
 
     const data =
         places[currentPlace][currentLanguage];
 
 
-    document.getElementById("heading").innerText =
-        data.heading;
+    document.getElementById("heading")
+        .innerText = data.heading;
 
 
-    document.getElementById("description").innerText =
-        data.description;
+    document.getElementById("description")
+        .innerText = data.description;
 
 
-    document.getElementById("location").innerText =
-        data.location;
+    document.getElementById("connectionTitle")
+        .innerText = data.connectionTitle;
 
 
-    document.getElementById("association").innerText =
-        data.association;
+    document.getElementById("connection")
+        .innerText = data.connection;
+
+
+    document.getElementById("todayTitle")
+        .innerText = data.todayTitle;
+
+
+    document.getElementById("today")
+        .innerText = data.today;
+
+
+    document.getElementById("famousTitle")
+        .innerText = data.famousTitle;
+
+
+    const list =
+        document.getElementById("famousList");
+
+    list.innerHTML = "";
+
+
+    data.famous.forEach(function(item) {
+
+        const li =
+            document.createElement("li");
+
+        li.innerText = item;
+
+        list.appendChild(li);
+
+    });
+
+
+    document.getElementById("foodTitle")
+        .innerText = data.foodTitle;
+
+
+    document.getElementById("food")
+        .innerText = data.food;
+
+
+    document.getElementById("specialTitle")
+        .innerText = data.specialTitle;
+
+
+    document.getElementById("specialMessage")
+        .innerText = data.special;
 
 
     if (currentLanguage === "hi") {
 
-        document.getElementById("locationLabel").innerText =
-            "📍 स्थान: ";
+        document.getElementById("listenText")
+            .innerText = "सुनें";
 
-        document.getElementById("associationLabel").innerText =
-            "📖 संबंध: ";
-
-        document.getElementById("listenText").innerText =
-            "सुनें";
-
-        document.getElementById("stopText").innerText =
-            "रोकें";
+        document.getElementById("stopText")
+            .innerText = "रोकें";
 
     } else {
 
-        document.getElementById("locationLabel").innerText =
-            "📍 Location: ";
+        document.getElementById("listenText")
+            .innerText = "Listen";
 
-        document.getElementById("associationLabel").innerText =
-            "📖 Association: ";
+        document.getElementById("stopText")
+            .innerText = "Stop";
 
-        document.getElementById("listenText").innerText =
-            "Listen";
-
-        document.getElementById("stopText").innerText =
-            "Stop";
     }
+
 }
 
 
-/* =========================================
+/* =========================================================
    VOICE
-========================================= */
+========================================================= */
 
 function speak() {
 
@@ -767,13 +1515,31 @@ function speak() {
         places[currentPlace][currentLanguage];
 
 
-    const text =
-        data.heading +
-        ". " +
-        data.description +
-        ". " +
-        data.association +
-        ".";
+    let text =
+
+        data.heading + ". " +
+
+        data.description + ". " +
+
+        data.connectionTitle + ". " +
+
+        data.connection + ". " +
+
+        data.todayTitle + ". " +
+
+        data.today + ". " +
+
+        data.famousTitle + ". " +
+
+        data.famous.join(", ") + ". " +
+
+        data.foodTitle + ". " +
+
+        data.food + ". " +
+
+        data.specialTitle + ". " +
+
+        data.special;
 
 
     const speech =
@@ -782,13 +1548,12 @@ function speak() {
 
     if (currentLanguage === "hi") {
 
-        speech.lang =
-            "hi-IN";
+        speech.lang = "hi-IN";
 
     } else {
 
-        speech.lang =
-            "en-IN";
+        speech.lang = "en-IN";
+
     }
 
 
@@ -798,33 +1563,35 @@ function speak() {
 
 
     const voices =
-        speechSynthesis.getVoices();
+        window.speechSynthesis.getVoices();
 
 
-    /* Try to find the requested Indian language voice */
+    /* Prefer Indian voices */
 
     let voice =
-        voices.find(
-            v =>
-            v.lang.toLowerCase() ===
-            speech.lang.toLowerCase()
-        );
+        voices.find(function(v) {
+
+            return v.lang.toLowerCase()
+                === speech.lang.toLowerCase();
+
+        });
 
 
-    /* If exact voice isn't available,
-       try the same language */
+    /* If exact Indian voice isn't available */
 
     if (!voice) {
 
         voice =
-            voices.find(
-                v =>
-                v.lang
-                .toLowerCase()
-                .startsWith(
-                    currentLanguage
-                )
-            );
+            voices.find(function(v) {
+
+                return v.lang
+                    .toLowerCase()
+                    .startsWith(
+                        currentLanguage
+                    );
+
+            });
+
     }
 
 
@@ -832,39 +1599,43 @@ function speak() {
 
         speech.voice =
             voice;
+
     }
 
 
-    speechSynthesis.speak(
+    window.speechSynthesis.speak(
         speech
     );
+
 }
 
 
-/* =========================================
+/* =========================================================
    STOP VOICE
-========================================= */
+========================================================= */
 
 function stopVoice() {
 
-    speechSynthesis.cancel();
+    window.speechSynthesis.cancel();
 
 }
 
 
-/* Load voices when browser provides them */
+/* =========================================================
+   LOAD VOICES
+========================================================= */
 
-speechSynthesis.onvoiceschanged =
+window.speechSynthesis.onvoiceschanged =
 function() {
 
-    speechSynthesis.getVoices();
+    window.speechSynthesis.getVoices();
 
 };
 
 
-/* =========================================
+/* =========================================================
    START
-========================================= */
+========================================================= */
 
 displayPlace();
 

@@ -7,7 +7,6 @@
 <title>Shri Ram Journey</title>
 
 <style>
-
 * {
     box-sizing: border-box;
 }
@@ -16,21 +15,18 @@ body {
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
     background:
-        linear-gradient(rgba(60,25,5,0.72), rgba(60,25,5,0.72)),
-        radial-gradient(circle at top, #f4c46b, #6b2708);
+        radial-gradient(circle at top, #f8d17a 0%, #8b3508 55%, #3b1707 100%);
     color: #3b1b08;
     min-height: 100vh;
 }
 
-/* HEADER */
-
 header {
     background:
-        linear-gradient(135deg, #7b2500, #b84b00, #7b2500);
+        linear-gradient(135deg, #722300, #b84b00, #722300);
     color: white;
     text-align: center;
     padding: 28px 15px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    box-shadow: 0 5px 18px rgba(0,0,0,.35);
 }
 
 header h1 {
@@ -42,10 +38,7 @@ header h1 {
 header p {
     margin: 8px 0 0;
     font-size: 16px;
-    opacity: 0.95;
 }
-
-/* MAIN */
 
 .container {
     width: 94%;
@@ -54,17 +47,12 @@ header p {
 }
 
 .card {
-    background:
-        linear-gradient(rgba(255,248,226,0.97),
-                        rgba(255,238,194,0.97));
+    background: rgba(255,248,226,.98);
+    border: 2px solid #d49a3a;
     border-radius: 24px;
     padding: 30px;
-    box-shadow:
-        0 15px 40px rgba(0,0,0,0.4);
-    border: 2px solid #d49332;
+    box-shadow: 0 15px 40px rgba(0,0,0,.38);
 }
-
-/* PLACE TITLE */
 
 .place {
     text-align: center;
@@ -83,31 +71,20 @@ header p {
     font-size: 15px;
 }
 
-/* SYMBOL */
-
 .image-box {
     height: 210px;
     margin: 25px 0;
     border-radius: 18px;
-
     background:
-        radial-gradient(circle at center,
-        #ffd978,
-        #c45b0a 65%,
-        #702000);
-
+        radial-gradient(circle at center, #ffd979, #c85c0a 62%, #6d2100);
     display: flex;
-    justify-content: center;
     align-items: center;
-
+    justify-content: center;
     font-size: 80px;
-
     box-shadow:
-        inset 0 0 30px rgba(255,255,255,0.25),
-        0 8px 20px rgba(0,0,0,0.25);
+        inset 0 0 30px rgba(255,255,255,.22),
+        0 8px 20px rgba(0,0,0,.25);
 }
-
-/* LANGUAGE BUTTONS */
 
 .buttons {
     display: flex;
@@ -125,8 +102,8 @@ button {
     cursor: pointer;
     color: white;
     background: #8b2d00;
-    transition: 0.2s;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    box-shadow: 0 4px 10px rgba(0,0,0,.2);
+    transition: .2s;
 }
 
 button:hover {
@@ -136,8 +113,6 @@ button:hover {
 button.active {
     background: #d66b00;
 }
-
-/* CONTENT */
 
 .content {
     font-size: 17px;
@@ -151,35 +126,67 @@ button.active {
 }
 
 .section {
-    margin-top: 20px;
+    margin-top: 22px;
 }
 
 .section-title {
     font-weight: bold;
     color: #8b2d00;
-    font-size: 18px;
-}
-
-.special {
-    background: #fff0c4;
-    border-left: 6px solid #d66b00;
-    padding: 16px;
-    margin-top: 20px;
-    border-radius: 10px;
+    font-size: 19px;
+    margin-bottom: 5px;
 }
 
 .famous {
-    background: rgba(255,255,255,0.65);
+    background: rgba(255,255,255,.65);
     padding: 15px 20px;
     border-radius: 12px;
     margin-top: 10px;
 }
 
 .famous ul {
-    margin-bottom: 0;
+    margin: 0;
+    padding-left: 22px;
 }
 
-/* VOICE */
+.geography {
+    margin-top: 24px;
+    background:
+        linear-gradient(135deg, #fff4c9, #ffe6a0);
+    border: 2px solid #d3942f;
+    border-radius: 15px;
+    padding: 19px;
+}
+
+.geography .section-title {
+    font-size: 21px;
+}
+
+.geo-note {
+    font-size: 14px;
+    line-height: 1.55;
+    color: #674524;
+    background: rgba(255,255,255,.6);
+    padding: 10px 12px;
+    border-radius: 9px;
+    margin: 10px 0 14px;
+}
+
+.geo-item {
+    margin: 9px 0;
+}
+
+.geo-label {
+    font-weight: bold;
+    color: #713000;
+}
+
+.special {
+    background: #fff0c4;
+    border-left: 6px solid #d66b00;
+    padding: 16px;
+    margin-top: 22px;
+    border-radius: 10px;
+}
 
 .listen {
     text-align: center;
@@ -197,8 +204,6 @@ button.active {
     margin-left: 8px;
 }
 
-/* FOOTER */
-
 footer {
     text-align: center;
     padding: 25px;
@@ -206,10 +211,7 @@ footer {
     font-size: 14px;
 }
 
-/* MOBILE */
-
 @media(max-width:600px) {
-
     header h1 {
         font-size: 26px;
     }
@@ -235,192 +237,131 @@ footer {
         padding: 11px 16px;
     }
 }
-
 </style>
 </head>
-
 
 <body>
 
 <header>
-
     <h1>🛕 Shri Ram Journey</h1>
-
-    <p>
-        Explore places associated with Shri Ram and the Ramayana tradition
-    </p>
-
+    <p>Explore places associated with Shri Ram and the Ramayana tradition</p>
 </header>
 
-
 <div class="container">
-
 <div class="card">
 
     <div class="place">
-
         <h2 id="placeName">Ayodhya</h2>
-
-        <small id="placeSubtitle">
-            Uttar Pradesh, India
-        </small>
-
+        <small id="placeSubtitle">Uttar Pradesh, India</small>
     </div>
 
-
-    <div class="image-box" id="emoji">
-        🛕
-    </div>
-
-
-    <!-- LANGUAGE -->
+    <div class="image-box" id="emoji">🛕</div>
 
     <div class="buttons">
-
-        <button
-            id="hindiBtn"
-            class="active"
-            onclick="setLanguage('hi')">
-
+        <button id="hindiBtn" class="active" onclick="setLanguage('hi')">
             🇮🇳 हिंदी
-
         </button>
 
-
-        <button
-            id="englishBtn"
-            onclick="setLanguage('en')">
-
+        <button id="englishBtn" onclick="setLanguage('en')">
             🇬🇧 English
-
         </button>
-
     </div>
-
 
     <div class="content">
 
         <h3 id="heading"></h3>
 
-
         <p id="description"></p>
 
-
-        <!-- CONNECTION -->
-
         <div class="section">
-
-            <div class="section-title"
-                 id="connectionTitle">
-            </div>
-
+            <div class="section-title" id="connectionTitle"></div>
             <p id="connection"></p>
-
         </div>
 
-
-        <!-- SPECIAL TODAY -->
-
         <div class="section">
-
-            <div class="section-title"
-                 id="todayTitle">
-            </div>
-
+            <div class="section-title" id="todayTitle"></div>
             <p id="today"></p>
-
         </div>
 
-
-        <!-- FAMOUS PLACES -->
-
         <div class="section">
-
-            <div class="section-title"
-                 id="famousTitle">
-            </div>
+            <div class="section-title" id="famousTitle"></div>
 
             <div class="famous">
-
                 <ul id="famousList"></ul>
-
             </div>
-
         </div>
 
-
-        <!-- FOOD -->
-
-        <div class="section"
-             id="foodSection">
-
-            <div class="section-title"
-                 id="foodTitle">
-            </div>
-
+        <div class="section" id="foodSection">
+            <div class="section-title" id="foodTitle"></div>
             <p id="food"></p>
-
         </div>
 
+        <!-- MODERN GEOGRAPHY -->
+        <div class="geography">
 
-        <!-- SPECIAL MESSAGE -->
+            <div class="section-title" id="geoTitle">
+                🗺️ Modern-Day Geography
+            </div>
+
+            <div class="geo-note" id="geoNote"></div>
+
+            <div class="geo-item">
+                <span class="geo-label" id="geoRegionLabel"></span>
+                <span id="geoRegion"></span>
+            </div>
+
+            <div class="geo-item">
+                <span class="geo-label" id="geoMountainLabel"></span>
+                <span id="geoMountain"></span>
+            </div>
+
+            <div class="geo-item">
+                <span class="geo-label" id="geoRiverLabel"></span>
+                <span id="geoRiver"></span>
+            </div>
+
+            <div class="geo-item">
+                <span class="geo-label" id="geoProtectedLabel"></span>
+                <span id="geoProtected"></span>
+            </div>
+
+            <div class="geo-item">
+                <span class="geo-label" id="geoFeatureLabel"></span>
+                <span id="geoFeature"></span>
+            </div>
+
+        </div>
 
         <div class="special">
-
             <strong id="specialTitle"></strong>
-
             <p id="specialMessage"></p>
-
         </div>
 
     </div>
-
-
-    <!-- VOICE -->
 
     <div class="listen">
 
         <button onclick="speak()">
-
-            🔊 <span id="listenText">
-                सुनें
-            </span>
-
+            🔊 <span id="listenText">सुनें</span>
         </button>
 
-
-        <button
-            class="stop"
-            onclick="stopVoice()">
-
-            ⏹ <span id="stopText">
-                रोकें
-            </span>
-
+        <button class="stop" onclick="stopVoice()">
+            ⏹ <span id="stopText">रोकें</span>
         </button>
 
     </div>
 
 </div>
-
 </div>
 
-
 <footer>
-
     © 2026 Shri Ram Journey | Interactive QR Heritage Project
-
 </footer>
 
 
 <script>
 
-/* =========================================================
-   LOCATION DATABASE
-========================================================= */
-
 const places = {
-
 
 /* =========================================================
    AYODHYA
@@ -433,7 +374,6 @@ ayodhya: {
     emoji: "🛕",
 
     hi: {
-
         heading: "अयोध्या के बारे में",
 
         description:
@@ -462,18 +402,35 @@ ayodhya: {
         foodTitle: "🍛 प्रसिद्ध भोजन",
 
         food:
-        "अयोध्या पारंपरिक उत्तर भारतीय शाकाहारी भोजन, मिठाइयों और स्थानीय व्यंजनों के लिए प्रसिद्ध है।",
+        "अयोध्या पारंपरिक उत्तर भारतीय शाकाहारी भोजन, मिठाइयों और स्थानीय व्यंजनों के लिए जानी जाती है।",
+
+        geoTitle: "🗺️ आधुनिक भौगोलिक जानकारी",
+
+        geoNote:
+        "नीचे दिए गए भौगोलिक features आज के आधुनिक क्षेत्र के हैं; इन्हें राम जी द्वारा निश्चित रूप से पार किए गए स्थान के रूप में नहीं बताया जा रहा है।",
+
+        geoRegionLabel: "📍 आधुनिक क्षेत्र: ",
+        geoRegion: "अयोध्या, उत्तर प्रदेश और गंगा के मैदानी क्षेत्र।",
+
+        geoMountainLabel: "⛰️ पर्वत / पर्वत श्रेणी: ",
+        geoMountain: "गंगा के मैदानी क्षेत्र में कोई प्रमुख पर्वत श्रेणी नहीं; उत्तर भारत के मैदानों का भू-दृश्य।",
+
+        geoRiverLabel: "🌊 नदी: ",
+        geoRiver: "सरयू नदी।",
+
+        geoProtectedLabel: "🌳 राष्ट्रीय उद्यान / संरक्षित क्षेत्र: ",
+        geoProtected: "अयोध्या के आसपास कोई प्रमुख राष्ट्रीय उद्यान मुख्य feature नहीं है; यह मुख्यतः नदी और मैदानी भू-दृश्य है।",
+
+        geoFeatureLabel: "🗺️ प्रमुख आधुनिक feature: ",
+        geoFeature: "सरयू के घाट और गंगा का मैदानी क्षेत्र।",
 
         specialTitle: "🌟 विशेष संदेश",
 
         special:
         "अयोध्या राम जी की वनवास यात्रा के आरंभ और अंत का प्रतीक है — वे यहीं से निकले और 14 वर्ष बाद यहीं लौटे।"
-
     },
 
-
     en: {
-
         heading: "About Ayodhya",
 
         description:
@@ -504,18 +461,35 @@ ayodhya: {
         food:
         "Ayodhya is known for traditional North Indian vegetarian food, sweets and local snacks.",
 
+        geoTitle: "🗺️ Modern-Day Geography",
+
+        geoNote:
+        "These are modern geographical features of the present-day region. They are not being claimed as places that Ram Ji definitely crossed.",
+
+        geoRegionLabel: "📍 Modern Region: ",
+        geoRegion: "Ayodhya, Uttar Pradesh, within the Gangetic Plain.",
+
+        geoMountainLabel: "⛰️ Mountain / Range: ",
+        geoMountain: "The area is part of the northern plains rather than a major mountain range.",
+
+        geoRiverLabel: "🌊 River: ",
+        geoRiver: "Sarayu River.",
+
+        geoProtectedLabel: "🌳 National Park / Protected Area: ",
+        geoProtected: "No major national park is the main geographical feature of Ayodhya; the landscape is dominated by river and plain geography.",
+
+        geoFeatureLabel: "🗺️ Major Modern Feature: ",
+        geoFeature: "Sarayu riverfront and the wider Gangetic Plain.",
+
         specialTitle: "🌟 Special Message",
 
         special:
         "Ayodhya represents the beginning and end of Ram Ji's exile journey — he left from here and returned here after 14 years."
-
     }
-
 },
 
-
 /* =========================================================
-   SRINGAVERAPURA
+   SHRINGVERAPURA
 ========================================================= */
 
 shringverpur: {
@@ -525,7 +499,6 @@ shringverpur: {
     emoji: "🌊",
 
     hi: {
-
         heading: "श्रृंगवेरपुर के बारे में",
 
         description:
@@ -552,18 +525,35 @@ shringverpur: {
         foodTitle: "🍛 प्रसिद्ध भोजन",
 
         food:
-        "इस स्थान के लिए विशेष भोजन की जानकारी उपलब्ध नहीं है।",
+        "यह क्षेत्र उत्तर भारतीय भोजन और स्थानीय व्यंजनों से जुड़ा है।",
+
+        geoTitle: "🗺️ आधुनिक भौगोलिक जानकारी",
+
+        geoNote:
+        "ये आधुनिक समय के उस क्षेत्र की भौगोलिक विशेषताएँ हैं जिसे श्रृंगवेरपुर से जोड़ा जाता है।",
+
+        geoRegionLabel: "📍 आधुनिक क्षेत्र: ",
+        geoRegion: "प्रयागराज क्षेत्र के निकट, उत्तर प्रदेश के गंगा मैदानी क्षेत्र में।",
+
+        geoMountainLabel: "⛰️ पर्वत / श्रेणी: ",
+        geoMountain: "यह क्षेत्र मुख्यतः मैदानी भू-भाग है; निकटवर्ती दक्षिणी क्षेत्र बुंदेलखंड और विंध्य भू-दृश्य की ओर बढ़ता है।",
+
+        geoRiverLabel: "🌊 नदी: ",
+        geoRiver: "गंगा नदी।",
+
+        geoProtectedLabel: "🌳 राष्ट्रीय उद्यान / संरक्षित क्षेत्र: ",
+        geoProtected: "इस स्थान की मुख्य आधुनिक भौगोलिक पहचान गंगा नदी और गंगा का मैदानी क्षेत्र है।",
+
+        geoFeatureLabel: "🗺️ प्रमुख आधुनिक feature: ",
+        geoFeature: "गंगा तट और गंगा के मैदानी क्षेत्र।",
 
         specialTitle: "🌟 विशेष संदेश",
 
         special:
         "श्रृंगवेरपुर को राम जी की वनवास यात्रा के एक महत्वपूर्ण प्रारंभिक पड़ाव के रूप में याद किया जाता है।"
-
     },
 
-
     en: {
-
         heading: "About Sringaverapura",
 
         description:
@@ -590,20 +580,37 @@ shringverpur: {
         foodTitle: "🍛 Famous Food",
 
         food:
-        "Specific food information for this location is not included in the project content.",
+        "The wider region is associated with North Indian food and local dishes.",
+
+        geoTitle: "🗺️ Modern-Day Geography",
+
+        geoNote:
+        "These are modern geographical features of the present-day region associated with Sringaverapura.",
+
+        geoRegionLabel: "📍 Modern Region: ",
+        geoRegion: "Near Prayagraj in Uttar Pradesh, within the Gangetic Plain.",
+
+        geoMountainLabel: "⛰️ Mountain / Range: ",
+        geoMountain: "Mainly a plain region; the terrain rises toward Bundelkhand and the Vindhyan region farther south.",
+
+        geoRiverLabel: "🌊 River: ",
+        geoRiver: "Ganga River.",
+
+        geoProtectedLabel: "🌳 National Park / Protected Area: ",
+        geoProtected: "The main modern geographical feature here is the Ganga River and its surrounding plain.",
+
+        geoFeatureLabel: "🗺️ Major Modern Feature: ",
+        geoFeature: "Ganga riverfront and Gangetic Plain.",
 
         specialTitle: "🌟 Special Point",
 
         special:
         "Sringaverapura is remembered as an important early stop in Ram Ji's journey into exile."
-
     }
-
 },
 
-
 /* =========================================================
-   PRAYAG
+   PRAYAGRAJ
 ========================================================= */
 
 prayagraj: {
@@ -613,7 +620,6 @@ prayagraj: {
     emoji: "🛕",
 
     hi: {
-
         heading: "प्रयाग के बारे में",
 
         description:
@@ -641,18 +647,35 @@ prayagraj: {
         foodTitle: "🍛 प्रसिद्ध भोजन",
 
         food:
-        "प्रयागराज में पारंपरिक उत्तर भारतीय भोजन और स्थानीय मिठाइयाँ प्रसिद्ध हैं।",
+        "प्रयागराज पारंपरिक उत्तर भारतीय भोजन और स्थानीय मिठाइयों के लिए प्रसिद्ध है।",
+
+        geoTitle: "🗺️ आधुनिक भौगोलिक जानकारी",
+
+        geoNote:
+        "प्रयागराज की आधुनिक भौगोलिक पहचान मुख्य रूप से नदी-संगम और गंगा के मैदानी क्षेत्र से जुड़ी है।",
+
+        geoRegionLabel: "📍 आधुनिक क्षेत्र: ",
+        geoRegion: "उत्तर प्रदेश का दक्षिणी भाग, गंगा के मैदानी क्षेत्र में।",
+
+        geoMountainLabel: "⛰️ पर्वत / श्रेणी: ",
+        geoMountain: "शहर का मुख्य भू-दृश्य मैदानी है; दक्षिण की ओर बुंदेलखंड और विंध्य क्षेत्र आते हैं।",
+
+        geoRiverLabel: "🌊 नदी: ",
+        geoRiver: "गंगा और यमुना; त्रिवेणी संगम की धार्मिक परंपरा में सरस्वती का भी उल्लेख है।",
+
+        geoProtectedLabel: "🌳 राष्ट्रीय उद्यान / संरक्षित क्षेत्र: ",
+        geoProtected: "प्रयागराज की मुख्य आधुनिक भौगोलिक पहचान नदी-संगम और गंगा का मैदानी क्षेत्र है।",
+
+        geoFeatureLabel: "🗺️ प्रमुख आधुनिक feature: ",
+        geoFeature: "त्रिवेणी संगम और विस्तृत बाढ़-मैदान।",
 
         specialTitle: "🌟 विशेष संदेश",
 
         special:
         "प्रयाग राम जी की यात्रा का एक महत्वपूर्ण पड़ाव था, जहाँ उन्हें आगे चित्रकूट जाने के लिए मार्गदर्शन मिला।"
-
     },
 
-
     en: {
-
         heading: "About Prayag",
 
         description:
@@ -682,15 +705,32 @@ prayagraj: {
         food:
         "Prayagraj is known for traditional North Indian food and local sweets.",
 
+        geoTitle: "🗺️ Modern-Day Geography",
+
+        geoNote:
+        "Prayagraj's modern geographical identity is strongly connected with its river confluence and the Gangetic Plain.",
+
+        geoRegionLabel: "📍 Modern Region: ",
+        geoRegion: "Southern Uttar Pradesh, within the Gangetic Plain.",
+
+        geoMountainLabel: "⛰️ Mountain / Range: ",
+        geoMountain: "The city itself is mainly a plain region; Bundelkhand and the Vindhyan region lie toward the south.",
+
+        geoRiverLabel: "🌊 River: ",
+        geoRiver: "Ganga and Yamuna; the Triveni tradition also refers to Saraswati.",
+
+        geoProtectedLabel: "🌳 National Park / Protected Area: ",
+        geoProtected: "The major modern geographical identity here is the river confluence and surrounding Gangetic Plain.",
+
+        geoFeatureLabel: "🗺️ Major Modern Feature: ",
+        geoFeature: "Triveni Sangam and its broad river floodplain.",
+
         specialTitle: "🌟 Special Point",
 
         special:
         "Prayag was an important stop where Ram Ji received guidance before continuing towards Chitrakoot."
-
     }
-
 },
-
 
 /* =========================================================
    CHITRAKOOT
@@ -703,7 +743,6 @@ chitrakoot: {
     emoji: "🌳",
 
     hi: {
-
         heading: "चित्रकूट के बारे में",
 
         description:
@@ -735,16 +774,33 @@ chitrakoot: {
         food:
         "चित्रकूट में पारंपरिक भारतीय भोजन और स्थानीय व्यंजन मिलते हैं।",
 
+        geoTitle: "🗺️ आधुनिक भौगोलिक जानकारी",
+
+        geoNote:
+        "चित्रकूट की आधुनिक भूगोल में विंध्य पर्वत श्रृंखला और मंदाकिनी नदी प्रमुख हैं।",
+
+        geoRegionLabel: "📍 आधुनिक क्षेत्र: ",
+        geoRegion: "उत्तर प्रदेश और मध्य प्रदेश की सीमा का क्षेत्र।",
+
+        geoMountainLabel: "⛰️ पर्वत / श्रेणी: ",
+        geoMountain: "विंध्य पर्वत श्रृंखला; कामदगिरि, हनुमान धारा और अन्य पहाड़ियाँ।",
+
+        geoRiverLabel: "🌊 नदी: ",
+        geoRiver: "मंदाकिनी (पैसविनी) नदी; क्षेत्र में यमुना सहित अन्य नदियाँ भी हैं।",
+
+        geoProtectedLabel: "🌳 राष्ट्रीय उद्यान / संरक्षित क्षेत्र: ",
+        geoProtected: "चित्रकूट की आधुनिक पहचान मुख्यतः विंध्य की पहाड़ियों, जंगलों और नदी घाटियों से है।",
+
+        geoFeatureLabel: "🗺️ प्रमुख आधुनिक feature: ",
+        geoFeature: "वनों से घिरी विंध्य पहाड़ियाँ, कामदगिरि और मंदाकिनी नदी।",
+
         specialTitle: "🌟 विशेष संदेश",
 
         special:
         "चित्रकूट वनवास के दौरान राम जी के जीवन से जुड़े सबसे महत्वपूर्ण स्थानों में से एक है।"
-
     },
 
-
     en: {
-
         heading: "About Chitrakoot",
 
         description:
@@ -776,15 +832,32 @@ chitrakoot: {
         food:
         "Chitrakoot offers traditional Indian food and local dishes.",
 
+        geoTitle: "🗺️ Modern-Day Geography",
+
+        geoNote:
+        "Modern Chitrakoot is strongly associated with the Vindhya mountain landscape and the Mandakini River.",
+
+        geoRegionLabel: "📍 Modern Region: ",
+        geoRegion: "The Uttar Pradesh–Madhya Pradesh border region.",
+
+        geoMountainLabel: "⛰️ Mountain / Range: ",
+        geoMountain: "Vindhya Range; the Chitrakoot hills include Kamadgiri, Hanuman Dhara and other local hills.",
+
+        geoRiverLabel: "🌊 River: ",
+        geoRiver: "Mandakini (Paiswini) River; the district also includes the Yamuna and other rivers.",
+
+        geoProtectedLabel: "🌳 National Park / Protected Area: ",
+        geoProtected: "The modern landscape is mainly characterized by Vindhyan hills, forests and river valleys.",
+
+        geoFeatureLabel: "🗺️ Major Modern Feature: ",
+        geoFeature: "Forested Vindhyan hills, Kamadgiri and the Mandakini River.",
+
         specialTitle: "🌟 Special Point",
 
         special:
         "Chitrakoot is one of the most important places associated with Ram Ji's life during exile."
-
     }
-
 },
-
 
 /* =========================================================
    DANDAKARANYA
@@ -797,7 +870,6 @@ dandakaranya: {
     emoji: "🌲",
 
     hi: {
-
         heading: "दंडकारण्य के बारे में",
 
         description:
@@ -811,9 +883,9 @@ dandakaranya: {
         todayTitle: "⭐ आज क्या विशेष है",
 
         today:
-        "यह क्षेत्र अपने जंगलों, जनजातीय संस्कृति, नदियों और प्राकृतिक सुंदरता के लिए जाना जाता है।",
+        "यह व्यापक क्षेत्र आज भी अपने जंगलों, जनजातीय संस्कृति, नदियों और प्राकृतिक सुंदरता के लिए जाना जाता है।",
 
-        famousTitle: "📍 प्रसिद्ध स्थान / चीजें",
+        famousTitle: "📍 प्रसिद्ध आधुनिक चीजें",
 
         famous: [
             "घने वन क्षेत्र",
@@ -825,18 +897,35 @@ dandakaranya: {
         foodTitle: "🍛 प्रसिद्ध भोजन",
 
         food:
-        "दंडकारण्य एक विशाल क्षेत्र है, इसलिए यहाँ अलग-अलग क्षेत्रों के स्थानीय भोजन मिलते हैं।",
+        "दंडकारण्य एक विशाल आधुनिक क्षेत्र है, इसलिए अलग-अलग राज्यों में अलग-अलग स्थानीय भोजन पाए जाते हैं।",
+
+        geoTitle: "🗺️ आधुनिक भौगोलिक जानकारी",
+
+        geoNote:
+        "दंडकारण्य को एक विशाल ऐतिहासिक वन क्षेत्र के रूप में समझा जाता है। इसलिए नीचे दिए गए modern features व्यापक मध्य भारतीय forest landscape के उदाहरण हैं, न कि राम जी द्वारा निश्चित रूप से पार किए गए स्थान।",
+
+        geoRegionLabel: "📍 आधुनिक क्षेत्र: ",
+        geoRegion: "मध्य भारत का व्यापक वन क्षेत्र, जिसमें वर्तमान छत्तीसगढ़, मध्य प्रदेश, महाराष्ट्र और ओडिशा के कुछ क्षेत्र शामिल माने जाते हैं।",
+
+        geoMountainLabel: "⛰️ पर्वत / श्रेणी: ",
+        geoMountain: "सतपुड़ा–मैकाल और मध्य भारतीय पहाड़ी भू-दृश्य के क्षेत्र।",
+
+        geoRiverLabel: "🌊 नदी: ",
+        geoRiver: "गोदावरी, इंद्रावती और साबरी जैसी प्रमुख नदियाँ व्यापक मध्य भारतीय क्षेत्र से जुड़ी हैं।",
+
+        geoProtectedLabel: "🌳 राष्ट्रीय उद्यान / संरक्षित क्षेत्र: ",
+        geoProtected: "कान्हा टाइगर रिज़र्व, मध्य प्रदेश — व्यापक आधुनिक Central Indian forest landscape का एक प्रमुख संरक्षित क्षेत्र।",
+
+        geoFeatureLabel: "🗺️ प्रमुख आधुनिक feature: ",
+        geoFeature: "मध्य भारतीय वन, पहाड़ियाँ, नदियाँ और वन्यजीव क्षेत्र।",
 
         specialTitle: "🌟 विशेष संदेश",
 
         special:
         "दंडकारण्य राम जी के वनवास की लंबी वन यात्रा का प्रतीक है।"
-
     },
 
-
     en: {
-
         heading: "About Dandakaranya",
 
         description:
@@ -850,9 +939,9 @@ dandakaranya: {
         todayTitle: "⭐ What is Special Today",
 
         today:
-        "The region is known for its forests, tribal culture, rivers and natural beauty.",
+        "The broad region is known for forests, tribal culture, rivers and natural landscapes.",
 
-        famousTitle: "📍 Famous Places / Things Today",
+        famousTitle: "📍 Famous Modern Features",
 
         famous: [
             "Dense forest regions",
@@ -864,17 +953,34 @@ dandakaranya: {
         foodTitle: "🍛 Famous Food",
 
         food:
-        "Dandakaranya is a large region with different local cuisines across its areas.",
+        "Dandakaranya covers a broad modern region, so different states have different local cuisines.",
+
+        geoTitle: "🗺️ Modern-Day Geography",
+
+        geoNote:
+        "Dandakaranya was a broad forest region. The modern features below are examples from the wider Central Indian forest landscape, not claims that Ram Ji definitely crossed each one.",
+
+        geoRegionLabel: "📍 Modern Region: ",
+        geoRegion: "A broad forest belt including parts of present-day Chhattisgarh, Madhya Pradesh, Maharashtra and Odisha.",
+
+        geoMountainLabel: "⛰️ Mountain / Range: ",
+        geoMountain: "Satpura–Maikal and other Central Indian hill landscapes.",
+
+        geoRiverLabel: "🌊 River: ",
+        geoRiver: "Major rivers associated with the broader region include the Godavari, Indravati and Sabari.",
+
+        geoProtectedLabel: "🌳 National Park / Protected Area: ",
+        geoProtected: "Kanha Tiger Reserve, Madhya Pradesh — an important protected area in the wider Central Indian forest landscape.",
+
+        geoFeatureLabel: "🗺️ Major Modern Feature: ",
+        geoFeature: "Central Indian forests, hills, rivers and wildlife landscapes.",
 
         specialTitle: "🌟 Special Point",
 
         special:
         "Dandakaranya represents the long forest journey of Ram Ji during his exile."
-
     }
-
 },
-
 
 /* =========================================================
    PANCHAVATI
@@ -887,7 +993,6 @@ panchavati: {
     emoji: "🌿",
 
     hi: {
-
         heading: "पंचवटी / नासिक के बारे में",
 
         description:
@@ -916,18 +1021,35 @@ panchavati: {
         foodTitle: "🍛 प्रसिद्ध भोजन",
 
         food:
-        "नासिक क्षेत्र अपने पारंपरिक महाराष्ट्रीयन भोजन और स्थानीय व्यंजनों के लिए जाना जाता है।",
+        "नासिक क्षेत्र पारंपरिक महाराष्ट्रीयन भोजन और स्थानीय व्यंजनों के लिए जाना जाता है।",
+
+        geoTitle: "🗺️ आधुनिक भौगोलिक जानकारी",
+
+        geoNote:
+        "पंचवटी की आधुनिक भूगोल में गोदावरी नदी और नासिक के पश्चिमी घाट का भू-दृश्य प्रमुख है।",
+
+        geoRegionLabel: "📍 आधुनिक क्षेत्र: ",
+        geoRegion: "नासिक, महाराष्ट्र।",
+
+        geoMountainLabel: "⛰️ पर्वत / श्रेणी: ",
+        geoMountain: "पश्चिमी घाट (सह्याद्रि) का व्यापक क्षेत्र।",
+
+        geoRiverLabel: "🌊 नदी: ",
+        geoRiver: "गोदावरी नदी।",
+
+        geoProtectedLabel: "🌳 राष्ट्रीय उद्यान / संरक्षित क्षेत्र: ",
+        geoProtected: "नासिक क्षेत्र पश्चिमी घाट के व्यापक जैव-विविधता landscape से जुड़ा है।",
+
+        geoFeatureLabel: "🗺️ प्रमुख आधुनिक feature: ",
+        geoFeature: "गोदावरी नदी, नासिक की पहाड़ियाँ और पश्चिमी घाट का परिदृश्य।",
 
         specialTitle: "🌟 विशेष संदेश",
 
         special:
         "पंचवटी वनवास के दौरान राम जी, सीता जी और लक्ष्मण जी से जुड़े सबसे महत्वपूर्ण स्थानों में से एक है।"
-
     },
 
-
     en: {
-
         heading: "About Panchavati / Nashik",
 
         description:
@@ -956,17 +1078,34 @@ panchavati: {
         foodTitle: "🍛 Famous Food",
 
         food:
-        "Nashik is known for traditional Maharashtrian food and local dishes.",
+        "The Nashik region is known for traditional Maharashtrian food and local dishes.",
+
+        geoTitle: "🗺️ Modern-Day Geography",
+
+        geoNote:
+        "Panchavati's modern geography is strongly connected with the Godavari River and the wider Western Ghats landscape around Nashik.",
+
+        geoRegionLabel: "📍 Modern Region: ",
+        geoRegion: "Nashik, Maharashtra.",
+
+        geoMountainLabel: "⛰️ Mountain / Range: ",
+        geoMountain: "Western Ghats, also called the Sahyadri range, in the wider Nashik region.",
+
+        geoRiverLabel: "🌊 River: ",
+        geoRiver: "Godavari River.",
+
+        geoProtectedLabel: "🌳 National Park / Protected Area: ",
+        geoProtected: "The wider Nashik region forms part of the Western Ghats biodiversity landscape.",
+
+        geoFeatureLabel: "🗺️ Major Modern Feature: ",
+        geoFeature: "Godavari River, Nashik hills and the Western Ghats landscape.",
 
         specialTitle: "🌟 Special Point",
 
         special:
         "Panchavati is one of the most important places connected with Ram Ji, Sita Ji and Lakshman Ji during their exile."
-
     }
-
 },
-
 
 /* =========================================================
    KISHKINDHA
@@ -979,7 +1118,6 @@ kishkindha: {
     emoji: "🐒",
 
     hi: {
-
         heading: "किष्किंधा के बारे में",
 
         description:
@@ -1010,16 +1148,33 @@ kishkindha: {
         food:
         "हम्पी और कर्नाटक क्षेत्र में पारंपरिक दक्षिण भारतीय भोजन और स्थानीय व्यंजन प्रसिद्ध हैं।",
 
+        geoTitle: "🗺️ आधुनिक भौगोलिक जानकारी",
+
+        geoNote:
+        "हम्पी की आधुनिक भूगोल में चट्टानी पहाड़ियाँ और तुंगभद्रा नदी प्रमुख हैं।",
+
+        geoRegionLabel: "📍 आधुनिक क्षेत्र: ",
+        geoRegion: "हम्पी, कर्नाटक।",
+
+        geoMountainLabel: "⛰️ पर्वत / पहाड़ी: ",
+        geoMountain: "हम्पी का विशाल चट्टानी पहाड़ी भू-दृश्य; अंजनाद्री और मतंग पहाड़ियाँ प्रमुख स्थानीय स्थल हैं।",
+
+        geoRiverLabel: "🌊 नदी: ",
+        geoRiver: "तुंगभद्रा नदी।",
+
+        geoProtectedLabel: "🌳 राष्ट्रीय उद्यान / संरक्षित क्षेत्र: ",
+        geoProtected: "हम्पी क्षेत्र की मुख्य आधुनिक पहचान उसका विरासत और चट्टानी नदी-घाटी landscape है।",
+
+        geoFeatureLabel: "🗺️ प्रमुख आधुनिक feature: ",
+        geoFeature: "तुंगभद्रा नदी और बड़े-बड़े granite boulders वाली पहाड़ियाँ।",
+
         specialTitle: "🌟 विशेष संदेश",
 
         special:
         "किष्किंधा को उस स्थान के रूप में याद किया जाता है जहाँ राम जी की भेंट हनुमान जी से हुई।"
-
     },
 
-
     en: {
-
         heading: "About Kishkindha",
 
         description:
@@ -1050,15 +1205,32 @@ kishkindha: {
         food:
         "Hampi and Karnataka are known for traditional South Indian food and local dishes.",
 
+        geoTitle: "🗺️ Modern-Day Geography",
+
+        geoNote:
+        "The modern Hampi landscape is strongly characterized by rocky hills and the Tungabhadra River.",
+
+        geoRegionLabel: "📍 Modern Region: ",
+        geoRegion: "Hampi, Karnataka.",
+
+        geoMountainLabel: "⛰️ Mountain / Hills: ",
+        geoMountain: "A striking rocky hill landscape; Anjanadri Hill and Matanga Hill are important local landmarks.",
+
+        geoRiverLabel: "🌊 River: ",
+        geoRiver: "Tungabhadra River.",
+
+        geoProtectedLabel: "🌳 National Park / Protected Area: ",
+        geoProtected: "The main modern identity of Hampi is its heritage landscape and rocky river valley.",
+
+        geoFeatureLabel: "🗺️ Major Modern Feature: ",
+        geoFeature: "Tungabhadra River and its landscape of large granite boulders and hills.",
+
         specialTitle: "🌟 Special Point",
 
         special:
         "Kishkindha is remembered as the place where Ram Ji met Hanuman Ji."
-
     }
-
 },
-
 
 /* =========================================================
    RAMESWARAM
@@ -1066,13 +1238,12 @@ kishkindha: {
 
 rameswaram: {
 
-    name: "🌊 Rameswaram",
+    name: "🌊 Rameswaram & Dhanushkodi",
     subtitle: "Tamil Nadu, India",
     emoji: "🌊",
 
     hi: {
-
-        heading: "रामेश्वरम के बारे में",
+        heading: "रामेश्वरम और धनुष्कोडी",
 
         description:
         "रामेश्वरम तमिलनाडु में पंबन द्वीप पर स्थित एक प्रसिद्ध तीर्थ नगर है, जो भारत के दक्षिणी तट के पास है।",
@@ -1100,19 +1271,36 @@ rameswaram: {
         foodTitle: "🍛 प्रसिद्ध भोजन",
 
         food:
-        "रामेश्वरम में पारंपरिक दक्षिण भारतीय भोजन और समुद्री तटीय क्षेत्र के स्थानीय व्यंजन मिलते हैं।",
+        "रामेश्वरम में पारंपरिक दक्षिण भारतीय भोजन और तटीय स्थानीय व्यंजन मिलते हैं।",
+
+        geoTitle: "🗺️ आधुनिक भौगोलिक जानकारी",
+
+        geoNote:
+        "रामेश्वरम की आधुनिक पहचान समुद्री तट, द्वीप भूगोल और भारत-श्रीलंका के बीच के समुद्री क्षेत्र से जुड़ी है।",
+
+        geoRegionLabel: "📍 आधुनिक क्षेत्र: ",
+        geoRegion: "रामेश्वरम, तमिलनाडु; पंबन द्वीप और धनुष्कोडी क्षेत्र।",
+
+        geoMountainLabel: "⛰️ पर्वत / श्रेणी: ",
+        geoMountain: "यह तटीय और द्वीपीय क्षेत्र है; यहाँ प्रमुख आधुनिक feature समुद्री भूगोल है, न कि पर्वत श्रृंखला।",
+
+        geoRiverLabel: "🌊 नदी / समुद्री feature: ",
+        geoRiver: "पाक जलडमरूमध्य और मन्नार की खाड़ी का समुद्री क्षेत्र।",
+
+        geoProtectedLabel: "🌳 राष्ट्रीय उद्यान / संरक्षित क्षेत्र: ",
+        geoProtected: "Gulf of Mannar Marine Biosphere Reserve इस व्यापक समुद्री क्षेत्र का महत्वपूर्ण संरक्षण क्षेत्र है।",
+
+        geoFeatureLabel: "🗺️ प्रमुख आधुनिक feature: ",
+        geoFeature: "पंबन द्वीप, धनुष्कोडी और भारत-श्रीलंका के बीच का समुद्री क्षेत्र।",
 
         specialTitle: "🌟 विशेष संदेश",
 
         special:
         "रामेश्वरम को परंपरागत रूप से लंका की ओर यात्रा और राम सेतु से जोड़ा जाता है।"
-
     },
 
-
     en: {
-
-        heading: "About Rameswaram",
+        heading: "About Rameswaram & Dhanushkodi",
 
         description:
         "Rameswaram is a famous pilgrimage town on Pamban Island in Tamil Nadu, near the southern coast of India.",
@@ -1142,15 +1330,32 @@ rameswaram: {
         food:
         "Rameswaram offers traditional South Indian food and local coastal dishes.",
 
+        geoTitle: "🗺️ Modern-Day Geography",
+
+        geoNote:
+        "Rameswaram's modern identity is strongly connected with island geography, the coast and the sea between India and Sri Lanka.",
+
+        geoRegionLabel: "📍 Modern Region: ",
+        geoRegion: "Rameswaram, Tamil Nadu; Pamban Island and Dhanushkodi.",
+
+        geoMountainLabel: "⛰️ Mountain / Range: ",
+        geoMountain: "This is a coastal and island region; its main modern geographical feature is the seascape rather than a mountain range.",
+
+        geoRiverLabel: "🌊 River / Marine Feature: ",
+        geoRiver: "Palk Strait and the Gulf of Mannar region.",
+
+        geoProtectedLabel: "🌳 National Park / Protected Area: ",
+        geoProtected: "The Gulf of Mannar Marine Biosphere Reserve is an important conservation area in the wider marine region.",
+
+        geoFeatureLabel: "🗺️ Major Modern Feature: ",
+        geoFeature: "Pamban Island, Dhanushkodi and the marine region between India and Sri Lanka.",
+
         specialTitle: "🌟 Special Point",
 
         special:
         "Rameswaram is traditionally associated with the journey towards Lanka and the Ram Setu."
-
     }
-
 },
-
 
 /* =========================================================
    LANKA
@@ -1163,7 +1368,6 @@ lanka: {
     emoji: "🏝️",
 
     hi: {
-
         heading: "लंका के बारे में",
 
         description:
@@ -1194,16 +1398,33 @@ lanka: {
         food:
         "श्रीलंका अपने पारंपरिक चावल, करी और विभिन्न स्थानीय व्यंजनों के लिए प्रसिद्ध है।",
 
+        geoTitle: "🗺️ आधुनिक भौगोलिक जानकारी",
+
+        geoNote:
+        "वर्तमान श्रीलंका की भौगोलिक विशेषताओं को यहाँ उस परंपरागत Lanka identification के संदर्भ में दिखाया गया है। इन्हें राम जी की निश्चित ऐतिहासिक यात्रा का प्रमाण नहीं माना गया है।",
+
+        geoRegionLabel: "📍 आधुनिक क्षेत्र: ",
+        geoRegion: "श्रीलंका द्वीप।",
+
+        geoMountainLabel: "⛰️ पर्वत / श्रेणी: ",
+        geoMountain: "Central Highlands of Sri Lanka, जहाँ देश के प्रमुख ऊँचे पर्वतीय क्षेत्र हैं।",
+
+        geoRiverLabel: "🌊 नदी / जल feature: ",
+        geoRiver: "श्रीलंका की अनेक नदियाँ और समुद्री तट; यह एक द्वीपीय देश है।",
+
+        geoProtectedLabel: "🌳 राष्ट्रीय उद्यान / संरक्षित क्षेत्र: ",
+        geoProtected: "Horton Plains National Park श्रीलंका के Central Highlands का एक प्रमुख आधुनिक protected area है।",
+
+        geoFeatureLabel: "🗺️ प्रमुख आधुनिक feature: ",
+        geoFeature: "Central Highlands, forests, mountains and coastal landscapes.",
+
         specialTitle: "🌟 विशेष संदेश",
 
         special:
         "लंका राम जी की वनवास यात्रा के अंतिम महान युद्ध का प्रतीक है।"
-
     },
 
-
     en: {
-
         heading: "About Lanka",
 
         description:
@@ -1234,15 +1455,32 @@ lanka: {
         food:
         "Sri Lanka is known for traditional rice, curry and many local dishes.",
 
+        geoTitle: "🗺️ Modern-Day Geography",
+
+        geoNote:
+        "These modern geographical features are shown in the context of the traditional identification of Lanka with Sri Lanka. They are not presented as proof of Ram Ji's exact historical route.",
+
+        geoRegionLabel: "📍 Modern Region: ",
+        geoRegion: "The island nation of Sri Lanka.",
+
+        geoMountainLabel: "⛰️ Mountain / Range: ",
+        geoMountain: "The Central Highlands of Sri Lanka contain major highland and mountain landscapes.",
+
+        geoRiverLabel: "🌊 River / Water Feature: ",
+        geoRiver: "Sri Lanka has numerous rivers and a long surrounding coastline.",
+
+        geoProtectedLabel: "🌳 National Park / Protected Area: ",
+        geoProtected: "Horton Plains National Park is an important modern protected area in Sri Lanka's Central Highlands.",
+
+        geoFeatureLabel: "🗺️ Major Modern Feature: ",
+        geoFeature: "Central Highlands, forests, mountains and coastal landscapes.",
+
         specialTitle: "🌟 Special Point",
 
         special:
         "Lanka represents the final great battle of Ram Ji's exile journey."
-
     }
-
 },
-
 
 /* =========================================================
    JANAKPUR
@@ -1255,7 +1493,6 @@ janakpur: {
     emoji: "🏛️",
 
     hi: {
-
         heading: "जनकपुर के बारे में",
 
         description:
@@ -1284,16 +1521,33 @@ janakpur: {
         food:
         "जनकपुर में पारंपरिक नेपाली और मैथिली भोजन तथा स्थानीय मिठाइयाँ प्रसिद्ध हैं।",
 
+        geoTitle: "🗺️ आधुनिक भौगोलिक जानकारी",
+
+        geoNote:
+        "जनकपुर की आधुनिक भौगोलिक पहचान नेपाल के तराई क्षेत्र और उत्तर में हिमालय की व्यापक पृष्ठभूमि से जुड़ी है।",
+
+        geoRegionLabel: "📍 आधुनिक क्षेत्र: ",
+        geoRegion: "जनकपुर, नेपाल का दक्षिणी तराई क्षेत्र।",
+
+        geoMountainLabel: "⛰️ पर्वत / श्रेणी: ",
+        geoMountain: "जनकपुर स्वयं मैदानी तराई क्षेत्र में है; दूर उत्तर में हिमालय पर्वत श्रेणी की व्यापक पृष्ठभूमि है।",
+
+        geoRiverLabel: "🌊 नदी: ",
+        geoRiver: "मिथिला-तराई क्षेत्र में कई छोटी-बड़ी नदियाँ और मौसमी जलधाराएँ हैं।",
+
+        geoProtectedLabel: "🌳 राष्ट्रीय उद्यान / संरक्षित क्षेत्र: ",
+        geoProtected: "जनकपुर की मुख्य आधुनिक पहचान तराई के मैदान और मिथिला सांस्कृतिक landscape से है।",
+
+        geoFeatureLabel: "🗺️ प्रमुख आधुनिक feature: ",
+        geoFeature: "तराई के उपजाऊ मैदान और उत्तर में हिमालय की दूर की पर्वतीय पृष्ठभूमि।",
+
         specialTitle: "🌟 विशेष संदेश",
 
         special:
         "जनकपुर राम जी और सीता जी के विवाह की रामायण परंपरा से जुड़ा प्रमुख स्थान है।"
-
     },
 
-
     en: {
-
         heading: "About Janakpur",
 
         description:
@@ -1322,13 +1576,31 @@ janakpur: {
         food:
         "Janakpur is known for traditional Nepali and Maithili food and local sweets.",
 
+        geoTitle: "🗺️ Modern-Day Geography",
+
+        geoNote:
+        "Janakpur's modern geography is associated with Nepal's Terai plains, with the Himalayan mountain system forming the broader northern backdrop.",
+
+        geoRegionLabel: "📍 Modern Region: ",
+        geoRegion: "Janakpur in the southern Terai region of Nepal.",
+
+        geoMountainLabel: "⛰️ Mountain / Range: ",
+        geoMountain: "Janakpur itself is in the plains; the Himalayan mountain system lies far to the north as the broader regional backdrop.",
+
+        geoRiverLabel: "🌊 River: ",
+        geoRiver: "The Mithila–Terai region contains several rivers and seasonal waterways.",
+
+        geoProtectedLabel: "🌳 National Park / Protected Area: ",
+        geoProtected: "The main modern geographical identity of Janakpur is the Terai plain and the Mithila cultural landscape.",
+
+        geoFeatureLabel: "🗺️ Major Modern Feature: ",
+        geoFeature: "Fertile Terai plains with the distant Himalayan mountain backdrop to the north.",
+
         specialTitle: "🌟 Special Point",
 
         special:
         "Janakpur is an important place associated with the Ramayana tradition of the marriage of Ram Ji and Sita Ji."
-
     }
-
 }
 
 };
@@ -1353,10 +1625,8 @@ function getPlaceFromURL() {
     return "ayodhya";
 }
 
-
 const currentPlace =
     getPlaceFromURL();
-
 
 let currentLanguage = "hi";
 
@@ -1384,7 +1654,7 @@ function displayPlace() {
 
 
 /* =========================================================
-   CHANGE LANGUAGE
+   LANGUAGE
 ========================================================= */
 
 function setLanguage(language) {
@@ -1411,7 +1681,7 @@ function setLanguage(language) {
 
 
 /* =========================================================
-   UPDATE PAGE
+   PAGE CONTENT
 ========================================================= */
 
 function updateLanguage() {
@@ -1419,40 +1689,31 @@ function updateLanguage() {
     const data =
         places[currentPlace][currentLanguage];
 
-
     document.getElementById("heading")
         .innerText = data.heading;
-
 
     document.getElementById("description")
         .innerText = data.description;
 
-
     document.getElementById("connectionTitle")
         .innerText = data.connectionTitle;
-
 
     document.getElementById("connection")
         .innerText = data.connection;
 
-
     document.getElementById("todayTitle")
         .innerText = data.todayTitle;
-
 
     document.getElementById("today")
         .innerText = data.today;
 
-
     document.getElementById("famousTitle")
         .innerText = data.famousTitle;
-
 
     const list =
         document.getElementById("famousList");
 
     list.innerHTML = "";
-
 
     data.famous.forEach(function(item) {
 
@@ -1465,22 +1726,62 @@ function updateLanguage() {
 
     });
 
-
     document.getElementById("foodTitle")
         .innerText = data.foodTitle;
-
 
     document.getElementById("food")
         .innerText = data.food;
 
 
+    /* MODERN GEOGRAPHY */
+
+    document.getElementById("geoTitle")
+        .innerText = data.geoTitle;
+
+    document.getElementById("geoNote")
+        .innerText = data.geoNote;
+
+    document.getElementById("geoRegionLabel")
+        .innerText = data.geoRegionLabel;
+
+    document.getElementById("geoRegion")
+        .innerText = data.geoRegion;
+
+    document.getElementById("geoMountainLabel")
+        .innerText = data.geoMountainLabel;
+
+    document.getElementById("geoMountain")
+        .innerText = data.geoMountain;
+
+    document.getElementById("geoRiverLabel")
+        .innerText = data.geoRiverLabel;
+
+    document.getElementById("geoRiver")
+        .innerText = data.geoRiver;
+
+    document.getElementById("geoProtectedLabel")
+        .innerText = data.geoProtectedLabel;
+
+    document.getElementById("geoProtected")
+        .innerText = data.geoProtected;
+
+    document.getElementById("geoFeatureLabel")
+        .innerText = data.geoFeatureLabel;
+
+    document.getElementById("geoFeature")
+        .innerText = data.geoFeature;
+
+
+    /* SPECIAL MESSAGE */
+
     document.getElementById("specialTitle")
         .innerText = data.specialTitle;
-
 
     document.getElementById("specialMessage")
         .innerText = data.special;
 
+
+    /* VOICE BUTTONS */
 
     if (currentLanguage === "hi") {
 
@@ -1497,9 +1798,7 @@ function updateLanguage() {
 
         document.getElementById("stopText")
             .innerText = "Stop";
-
     }
-
 }
 
 
@@ -1514,33 +1813,25 @@ function speak() {
     const data =
         places[currentPlace][currentLanguage];
 
-
-    let text =
-
+    const text =
         data.heading + ". " +
-
         data.description + ". " +
-
         data.connectionTitle + ". " +
-
         data.connection + ". " +
-
         data.todayTitle + ". " +
-
         data.today + ". " +
-
         data.famousTitle + ". " +
-
         data.famous.join(", ") + ". " +
-
         data.foodTitle + ". " +
-
         data.food + ". " +
-
+        data.geoTitle + ". " +
+        data.geoRegionLabel + data.geoRegion + ". " +
+        data.geoMountainLabel + data.geoMountain + ". " +
+        data.geoRiverLabel + data.geoRiver + ". " +
+        data.geoProtectedLabel + data.geoProtected + ". " +
+        data.geoFeatureLabel + data.geoFeature + ". " +
         data.specialTitle + ". " +
-
         data.special;
-
 
     const speech =
         new SpeechSynthesisUtterance(text);
@@ -1553,7 +1844,6 @@ function speak() {
     } else {
 
         speech.lang = "en-IN";
-
     }
 
 
@@ -1566,8 +1856,6 @@ function speak() {
         window.speechSynthesis.getVoices();
 
 
-    /* Prefer Indian voices */
-
     let voice =
         voices.find(function(v) {
 
@@ -1577,8 +1865,6 @@ function speak() {
         });
 
 
-    /* If exact Indian voice isn't available */
-
     if (!voice) {
 
         voice =
@@ -1586,27 +1872,18 @@ function speak() {
 
                 return v.lang
                     .toLowerCase()
-                    .startsWith(
-                        currentLanguage
-                    );
+                    .startsWith(currentLanguage);
 
             });
-
     }
 
 
     if (voice) {
-
-        speech.voice =
-            voice;
-
+        speech.voice = voice;
     }
 
 
-    window.speechSynthesis.speak(
-        speech
-    );
-
+    window.speechSynthesis.speak(speech);
 }
 
 
@@ -1615,21 +1892,14 @@ function speak() {
 ========================================================= */
 
 function stopVoice() {
-
     window.speechSynthesis.cancel();
-
 }
 
 
-/* =========================================================
-   LOAD VOICES
-========================================================= */
-
+/* Load voices */
 window.speechSynthesis.onvoiceschanged =
 function() {
-
     window.speechSynthesis.getVoices();
-
 };
 
 
